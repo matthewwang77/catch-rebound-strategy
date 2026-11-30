@@ -1,13 +1,26 @@
 {
-  "scan_time": "2026-11-30 16:42",
+  "scan_time": "2026-11-30 17:03",
   "scan_date": "20261130",
   "data_date": "2026-11-30",
-  "market": {},
+  "market": {
+    "上证": {
+      "price": 3674.49,
+      "pct": 1.89
+    },
+    "深证": {
+      "price": 11153.74,
+      "pct": 3.14
+    },
+    "创业板": {
+      "price": 2443.96,
+      "pct": 11.61
+    }
+  },
   "regime": {
     "status": "neutral",
-    "label": "数据不足，默认非熊市",
-    "avg_trend": 0,
-    "recommended_mode": "strict"
+    "label": "5档: 高潮期 — 短期风险积聚",
+    "avg_trend": 5.28,
+    "recommended_mode": "loose"
   },
   "modes": {
     "strict": {
