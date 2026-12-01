@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-01 15:01",
+  "scan_time": "2026-12-01 15:06",
   "scan_date": "20261201",
   "data_date": "2026-12-01",
   "market": {
     "上证": {
-      "price": 3648.02,
-      "pct": -0.72
+      "price": 3652.11,
+      "pct": -0.61
     },
     "深证": {
-      "price": 10989.2,
-      "pct": -1.48
+      "price": 11005.1,
+      "pct": -1.33
     },
     "创业板": {
       "price": 2542.18,
@@ -19,7 +19,7 @@
   "regime": {
     "status": "neutral",
     "label": "5档: 高潮期 — 短期风险积聚",
-    "avg_trend": 6.94,
+    "avg_trend": 7.08,
     "recommended_mode": "loose"
   },
   "modes": {
