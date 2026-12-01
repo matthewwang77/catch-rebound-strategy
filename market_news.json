@@ -1,166 +1,188 @@
 {
   "date": "20261201",
-  "market_summary": "今日早盘A股三大指数集体下跌，创业板指跌2.29%，两市半日缩量超2400亿，市场情绪偏弱。医药生物、房地产板块逆势走强，半导体、机器人等科技板块领跌，资金高低切换明显。",
+  "market_summary": "今日消息面多空交织，国常会稳市政策信号积极，但半导体、算力等科技板块受海外存储需求转弱及AI安全担忧拖累大幅下挫，创业板指跌逾3%，市场呈现沪强深弱格局，成交缩量。",
   "sentiment_impact": "偏空",
   "news": [
     {
-      "title": "创业板指下跌2.29% 两市半日缩量超2400亿 房地产股活跃",
+      "title": "里昂：预计2028年DRAM及NAND平均售价分别跌10%及20% 降三星电子及SK海力士目标价",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943932579.html",
-      "time": "2026-12-01 11:30:37",
-      "ai_summary": "创业板指半日跌2.29%",
-      "impact_analysis": "三大指数集体下跌，创业板指领跌2.29%，两市半日缩量超2400亿，显示市场情绪谨慎，资金观望，对大盘形成压制。",
+      "url": "https://finance.eastmoney.com/a/202612013943970952.html",
+      "time": "2026-12-01 13:53:49",
+      "ai_summary": "国常会部署稳市，中金响应",
+      "impact_analysis": "国务院常务会议释放稳市场政策信号，中金公司表态参与中长期资金入市，有助提振市场信心，利好券商及大盘蓝筹。",
       "affected_sectors": [
-        "大盘指数"
+        "券商",
+        "银行",
+        "保险"
       ],
-      "affected_stocks": [],
+      "affected_stocks": [
+        "601995.SS",
+        "600030.SS",
+        "601318.SS"
+      ],
       "importance": 9
     },
     {
-      "title": "医保目录创新药数量创新高，创新药ETF华泰柏瑞涨超2.1%",
+      "title": "“出口管制”同时进军海外 20万块英伟达GPU为何落子以色列",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943910972.html",
-      "time": "2026-12-01 10:53:15",
-      "ai_summary": "医保目录创新药数量创新高",
-      "impact_analysis": "医保目录新增107种药品，1类创新药51个创历年新高，拓宽创新药放量空间，直接利好创新药板块，提振医药生物行业情绪。",
+      "url": "https://finance.eastmoney.com/a/202612013943952927.html",
+      "time": "2026-12-01 12:50:03",
+      "ai_summary": "创业板指跌逾3%，科创50跌超4%",
+      "impact_analysis": "科技成长板块全线重挫，半导体、算力硬件、光伏领跌，市场风险偏好急剧下降，短期指数承压明显。",
       "affected_sectors": [
-        "创新药",
-        "医药生物"
+        "半导体",
+        "算力",
+        "光伏",
+        "创业板"
       ],
       "affected_stocks": [
-        "600276.SS",
-        "688180.SS"
+        "300750.SZ",
+        "688981.SS",
+        "300308.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "中金公司王曙光：将积极参与稳市及中长期资金入市相关工作",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612013943966453.html",
+      "time": "2026-12-01 13:28:30",
+      "ai_summary": "里昂下调存储芯片价格预期",
+      "impact_analysis": "里昂预计2028年DRAM/NAND价格下跌并下调韩系目标价，引发全球存储芯片需求担忧，直接冲击A股半导体板块情绪。",
+      "affected_sectors": [
+        "半导体",
+        "存储芯片",
+        "消费电子"
+      ],
+      "affected_stocks": [
+        "603986.SS",
+        "688008.SS",
+        "002049.SZ"
       ],
       "importance": 8
     },
     {
-      "title": "部分腿式机器人实施出口管制 宇树科技：正在评估影响 视情况披露",
+      "title": "高盛：存储器股短期正面催化剂或有限 重申三星电子及SK海力士“买入”评级",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943929030.html",
-      "time": "2026-12-01 11:24:20",
-      "ai_summary": "部分腿式机器人实施出口管制",
-      "impact_analysis": "商务部对部分腿式机器人实施出口管制，宇树科技开盘跌近9%，可能影响机器人产业链出口预期，对机器人板块构成利空。",
+      "url": "https://finance.eastmoney.com/a/202612013943966733.html",
+      "time": "2026-12-01 13:45:23",
+      "ai_summary": "摩根大通：电池业提早减产",
+      "impact_analysis": "电池行业提前减产预示2027年开局审慎，宁德时代持续减产，锂电产业链短期承压，但龙头评级增持提供一定支撑。",
       "affected_sectors": [
-        "机器人",
-        "人工智能"
+        "锂电池",
+        "新能源车",
+        "电池材料"
       ],
       "affected_stocks": [
-        "300124.SZ",
-        "688017.SS"
+        "300750.SZ",
+        "002460.SZ",
+        "300014.SZ"
       ],
-      "importance": 8
+      "importance": 7
     },
     {
-      "title": "瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法",
+      "title": "九丰能源成立生物科技公司",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943932251.html",
-      "time": "2026-12-01 11:28:00",
-      "ai_summary": "瑞银维持A股具有吸引力评级",
-      "impact_analysis": "瑞银维持A股“具有吸引力”评级，预测2027年沪深300盈利增长13.5%，外资机构看好A股，有助于提振市场信心，吸引外资流入。",
+      "url": "https://finance.eastmoney.com/a/202612013943958487.html",
+      "time": "2026-12-01 13:08:06",
+      "ai_summary": "两市成交额缩量超3200亿",
+      "impact_analysis": "沪深成交额突破1.5万亿但较昨日缩量超3200亿，市场交投活跃度下降，观望情绪浓厚，制约反弹动能。",
       "affected_sectors": [
-        "大盘指数",
-        "外资重仓"
+        "大盘"
       ],
       "affected_stocks": [],
-      "importance": 8
-    },
-    {
-      "title": "午间涨跌停股分析：58只涨停股、9只跌停股，房地产板块走强，万科A、华远控股、新大正涨停",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943933326.html",
-      "time": "2026-12-01 11:39:19",
-      "ai_summary": "房地产板块走强，万科A涨停",
-      "impact_analysis": "房地产板块走强，万科A等涨停，销售降幅收窄，估值修复预期升温，对地产链及大盘指数有支撑作用。",
-      "affected_sectors": [
-        "房地产",
-        "房地产服务"
-      ],
-      "affected_stocks": [
-        "000002.SZ",
-        "600048.SS"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "ETF午盘：地产ETF华宝领涨4.3% 科创半导体设备ETF华泰柏瑞领跌4.82%",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943932735.html",
-      "time": "2026-12-01 11:33:36",
-      "ai_summary": "地产ETF领涨，半导体设备ETF领跌",
-      "impact_analysis": "ETF表现分化，地产ETF涨4.3%显示资金流入地产板块，半导体设备ETF跌4.82%反映科技板块承压，市场风格切换明显。",
-      "affected_sectors": [
-        "房地产",
-        "半导体"
-      ],
-      "affected_stocks": [
-        "000002.SZ",
-        "002371.SZ"
-      ],
       "importance": 7
     },
     {
-      "title": "万科A突发涨停！地产ETF华宝（159707）标的指数冲高近5%！销售降幅收窄，估值洼地修复可期？",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk7600232.shtml",
-      "time": "2026-12-01 11:29",
-      "ai_summary": "万科A突发涨停，地产ETF冲高",
-      "impact_analysis": "龙头地产脉冲式走强，万科A涨停，地产ETF标的指数冲高近5%，销售降幅收窄，估值洼地修复可期，提振地产板块情绪。",
-      "affected_sectors": [
-        "房地产"
-      ],
-      "affected_stocks": [
-        "000002.SZ",
-        "600383.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "主力资金监控：新易盛净卖出超14亿",
+      "title": "摩根大通：电池业提早减产显示2027年开局或偏审慎 予宁德时代A股“增持”评级",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943914962.html",
-      "time": "2026-12-01 10:58:57",
-      "ai_summary": "主力资金净流出电子超69亿",
-      "impact_analysis": "主力资金早盘净流入房地产、生物制品，净流出电子超69亿，半导体、通信等科技板块承压，资金高低切换明显。",
+      "url": "https://finance.eastmoney.com/a/202612013943964774.html",
+      "time": "2026-12-01 13:39:51",
+      "ai_summary": "稀土永磁异动，中国稀土涨停",
+      "impact_analysis": "稀土板块逆势拉升，中国稀土涨停，显示资金在科技股大跌中寻找避险方向，稀土战略资源属性受关注。",
       "affected_sectors": [
-        "电子",
-        "半导体",
-        "通信"
+        "稀土永磁",
+        "有色金属"
       ],
       "affected_stocks": [
-        "002371.SZ",
-        "300502.SZ"
+        "000831.SZ",
+        "600111.SS",
+        "300748.SZ"
       ],
-      "importance": 7
+      "importance": 6
     },
     {
-      "title": "年末资金再寻“压舱石”，成立七周年的中证红利ETF招商（515080）配置价值几何？",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk3119993.shtml",
-      "time": "2026-12-01 10:52",
-      "ai_summary": "年末资金转向红利资产",
-      "impact_analysis": "市场缩量调整，成长板块调整更深，资金转向现金流确定的红利资产，中证红利ETF配置价值凸显，利好高股息板块。",
+      "title": "上调2万元！小米汽车官宣涨价",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612013943953411.html",
+      "time": "2026-12-01 12:51:26",
+      "ai_summary": "煤炭板块午后活跃",
+      "impact_analysis": "煤炭股逆势走强，安泰集团逼近涨停，高股息防御属性凸显，资金从成长向价值切换迹象明显。",
       "affected_sectors": [
-        "红利",
+        "煤炭",
         "高股息"
       ],
       "affected_stocks": [
+        "600408.SS",
         "601088.SS",
-        "600028.SS"
+        "600188.SS"
       ],
       "importance": 6
     },
     {
-      "title": "ETF两市成交额3253.77亿 同比减少368.05亿",
+      "title": "杭州1宗宅地溢价61.57%成交",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612013943932616.html",
-      "time": "2026-12-01 11:33:42",
-      "ai_summary": "ETF两市成交额同比减少368亿",
-      "impact_analysis": "ETF两市成交额3253.77亿，较昨日减少368.05亿，显示市场交投活跃度下降，资金参与度降低，对市场情绪有负面影响。",
+      "url": "https://finance.eastmoney.com/a/202612013943955051.html",
+      "time": "2026-12-01 12:54:00",
+      "ai_summary": "白酒概念拉升，皇台酒业涨停",
+      "impact_analysis": "白酒板块震荡走强，皇台酒业涨停，茅台跟涨，消费防御板块获资金青睐，反映市场避险情绪升温。",
       "affected_sectors": [
-        "大盘指数"
+        "白酒",
+        "食品饮料"
       ],
-      "affected_stocks": [],
+      "affected_stocks": [
+        "600519.SS",
+        "000995.SZ",
+        "000596.SZ"
+      ],
       "importance": 6
+    },
+    {
+      "title": "广汽集团等在安徽成立股权投资基金 出资额5亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612013943958368.html",
+      "time": "2026-12-01 13:06:16",
+      "ai_summary": "北京发布入境消费工作方案",
+      "impact_analysis": "北京出台24条措施促进入境消费和旅行服务出口，利好旅游、免税、航空等消费服务板块。",
+      "affected_sectors": [
+        "旅游",
+        "免税",
+        "航空"
+      ],
+      "affected_stocks": [
+        "601888.SS",
+        "600009.SS",
+        "600138.SS"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "华宝新能等成立科技公司，含AI软件开发业务",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612013943968074.html",
+      "time": "2026-12-01 13:48:55",
+      "ai_summary": "小米汽车官宣涨价2万元",
+      "impact_analysis": "小米YU7 GT涨价2万至40.99万，显示成本压力及品牌信心，对新能源车产业链价格预期产生一定影响。",
+      "affected_sectors": [
+        "新能源汽车",
+        "汽车零部件"
+      ],
+      "affected_stocks": [
+        "300750.SZ",
+        "002594.SZ",
+        "601127.SS"
+      ],
+      "importance": 5
     }
   ]
 }
