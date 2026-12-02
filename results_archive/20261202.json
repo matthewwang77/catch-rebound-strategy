@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-02 14:10",
+  "scan_time": "2026-12-02 15:17",
   "scan_date": "20261202",
   "data_date": "2026-12-01",
   "market": {
@@ -19,11 +19,11 @@
   "regime": {
     "status": "neutral",
     "label": "5档: 高潮期 — 短期风险积聚",
-    "avg_trend": 7.9,
+    "avg_trend": 7.6,
     "recommended_mode": "loose"
   },
   "modes": {
-    "strict": {
+    "loose": {
       "count": 0,
       "candidates": []
     }
