@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-03 11:36",
+  "scan_time": "2026-12-03 14:01",
   "scan_date": "20261203",
   "data_date": "2026-12-02",
   "market": {
@@ -19,11 +19,11 @@
   "regime": {
     "status": "neutral",
     "label": "4档: 发酵期 — 势头良好",
-    "avg_trend": 2.21,
+    "avg_trend": 1.63,
     "recommended_mode": "loose"
   },
   "modes": {
-    "strict": {
+    "loose": {
       "count": 0,
       "candidates": []
     }
