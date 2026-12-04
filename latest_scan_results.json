@@ -1,6 +1,6 @@
 {
-  "scan_time": "2026-12-03 16:40",
-  "scan_date": "20261203",
+  "scan_time": "2026-12-04 10:31",
+  "scan_date": "20261204",
   "data_date": "2026-12-03",
   "market": {
     "上证": {
@@ -12,14 +12,14 @@
       "pct": -0.25
     },
     "创业板": {
-      "price": 2484.3,
-      "pct": 0.62
+      "price": 2464.51,
+      "pct": -0.8
     }
   },
   "regime": {
     "status": "neutral",
     "label": "4档: 发酵期 — 势头良好",
-    "avg_trend": 1.82,
+    "avg_trend": 2.19,
     "recommended_mode": "loose"
   },
   "modes": {
