@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-04 14:01",
+  "scan_time": "2026-12-04 15:16",
   "scan_date": "20261204",
   "data_date": "2026-12-03",
   "market": {
@@ -19,7 +19,7 @@
   "regime": {
     "status": "bear",
     "label": "1档: 冰点期 — 坚决不参与",
-    "avg_trend": -2.65,
+    "avg_trend": -2.79,
     "recommended_mode": "bear"
   },
   "modes": {
