@@ -1,185 +1,188 @@
 {
   "date": "20261204",
-  "market_summary": "今日消息面整体偏暖，AI及半导体产业链动态密集，MINIMAX发布大模型、国民技术挑战后量子密码等事件提振科技板块情绪；美联储降息预期与政治干预交织，但国内金融政策信号积极，银行抢跑开门红显示信贷前置。市场缺乏系统性重磅政策，以结构性机会为主。",
-  "sentiment_impact": "偏多",
+  "market_summary": "今日消息面多空交织，早盘三大指数冲高后全线翻绿，创业板指跌逾1%，全市场近4900只个股下跌，成交额放量突破万亿显示资金分歧加大。半导体产业链逆势走强但港股芯片股走弱形成拖累，白酒等消费龙头护盘，农业板块受极端天气预期催化拉升，整体情绪偏谨慎。",
+  "sentiment_impact": "偏空",
   "news": [
     {
-      "title": "剑桥科技早盘涨逾6% 公司拟收购苏州鼎芯20%股权",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtci1842528.shtml",
-      "time": "2026-12-04 10:06",
-      "ai_summary": "特朗普称接到美联储主席降息诉求电话",
-      "impact_analysis": "美联储主席在议息会议前接到特朗普降息诉求电话，凸显政治干预货币政策风险。若降息预期强化，美元走弱利好A股外资流入，但若引发美联储独立性担忧，全球风险偏好可能波动，间接影响A股情绪。",
+      "title": "曹操出行将在杭州、苏州推进第二代Robotaxi",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947492328.html",
+      "time": "2026-12-04 10:27:00",
+      "ai_summary": "三大指数冲高回落全线翻绿",
+      "impact_analysis": "早盘指数冲高后集体翻绿，创业板指跌逾1%，下跌个股近4900只，显示市场抛压沉重、赚钱效应极差，短期大盘承压明显，需警惕情绪进一步恶化。",
       "affected_sectors": [
-        "银行",
+        "大盘指数",
+        "全市场"
+      ],
+      "affected_stocks": [
+        "000001.SS",
+        "399001.SZ",
+        "399006.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "法国再保险任命张芝源担任中国区寿险及健康险负责人",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947489371.html",
+      "time": "2026-12-04 10:25:05",
+      "ai_summary": "两市成交额破万亿放量超1200亿",
+      "impact_analysis": "成交额较昨日同期放量超1200亿，预计全天超2万亿，放量下跌反映资金分歧加剧、获利盘出逃，但高换手也意味后续存在修复动能，关注量能持续性。",
+      "affected_sectors": [
         "券商",
-        "外资重仓"
+        "大盘指数"
       ],
       "affected_stocks": [
-        "600036.SS",
-        "601318.SS"
+        "600030.SS",
+        "601211.SS"
       ],
       "importance": 8
     },
     {
-      "title": "光大期货有色金属类日报12.4",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtcq9661463.shtml",
-      "time": "2026-12-04 10:32",
-      "ai_summary": "MINIMAX发布2.74万亿参数M4模型股价暴涨",
-      "impact_analysis": "MINIMAX发布超大规模参数模型，股价大涨超43%，显示AI大模型竞赛升级。A股AI算力、应用及数据服务板块情绪受提振，国产大模型产业链关注度提升，但需警惕港股映射效应下的短期炒作风险。",
+      "title": "阿根廷制裁4家在马岛海域开采油气的外国企业",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947508383.html",
+      "time": "2026-12-04 10:53:00",
+      "ai_summary": "半导体产业链逆势领涨",
+      "impact_analysis": "芯源微、北方华创领跑，芯片设计、设备链走强，半导体设备ETF连续净流入近1亿，国产替代逻辑强化，但港股芯片股走弱形成拖累，板块内部分化需警惕。",
       "affected_sectors": [
-        "人工智能",
-        "算力",
-        "数据服务"
+        "半导体设备",
+        "芯片设计"
       ],
       "affected_stocks": [
-        "002230.SZ",
-        "300308.SZ",
-        "688256.SS"
+        "688037.SS",
+        "002371.SZ",
+        "688008.SS"
       ],
       "importance": 8
     },
     {
-      "title": "国民技术早盘大涨逾19% AI挑战新一代后量子密码标准",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxnvs9764444.shtml",
-      "time": "2026-12-04 10:00",
-      "ai_summary": "多家银行取消周末轮休抢跑2027开门红",
-      "impact_analysis": "多家银行取消周末轮休抢跑2027年开门红，反映信贷投放前置意愿强烈，预示年初信贷数据可能超预期。对银行板块构成基本面支撑，同时宽信用预期利好大盘指数，尤其金融权重股。",
+      "title": "华虹宏力、中微公司等成立创投基金 出资额13.85亿元",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947498972.html",
+      "time": "2026-12-04 10:43:09",
+      "ai_summary": "白酒龙头集体上攻茅台重回1500",
+      "impact_analysis": "金徽酒涨停，茅台重回1500元，食品饮料ETF逆市涨超1%，消费龙头护盘对冲指数下行压力，防御性资金回流大消费，短期风格切换信号值得关注。",
       "affected_sectors": [
-        "银行",
-        "金融"
+        "白酒",
+        "食品饮料"
       ],
       "affected_stocks": [
-        "600036.SS",
-        "601166.SS",
-        "000001.SZ"
+        "600519.SS",
+        "000858.SZ",
+        "600809.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "阿里开源Qwen4中等尺寸模型",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947501263.html",
+      "time": "2026-12-04 10:46:50",
+      "ai_summary": "最强厄尔尼诺持续至2027年3月",
+      "impact_analysis": "世界气象组织确认本轮厄尔尼诺为1950年以来最强且持续至2027年3月，农业板块震荡拉升万向德农涨停，种业、种植链受供给收缩预期催化，主题行情有望延续。",
+      "affected_sectors": [
+        "种业",
+        "农业种植"
+      ],
+      "affected_stocks": [
+        "600371.SS",
+        "600127.SS",
+        "831087.BJ"
       ],
       "importance": 7
     },
     {
-      "title": "光大期货农产品类日报12.4",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtcq9660402.shtml",
-      "time": "2026-12-04 10:31",
-      "ai_summary": "国民技术大涨逾19%挑战后量子密码标准",
-      "impact_analysis": "国民技术受AI挑战后量子密码标准消息刺激大涨，带动网络安全及密码技术板块关注度。后量子密码为前沿安全领域，事件催化下A股相关安全芯片、加密技术公司或迎主题性机会，但短期影响偏概念。",
+      "title": "苏州国资、领益智造持股公司成立算力科技公司",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947511991.html",
+      "time": "2026-12-04 11:05:08",
+      "ai_summary": "阿里开源Qwen4中等尺寸模型",
+      "impact_analysis": "阿里开源Qwen4系列首款中小尺寸模型，原生支持多模态与百万上下文，AI应用端成本进一步下降，利好AI应用、算力及国产芯片生态，但需注意AI交易情绪波动。",
       "affected_sectors": [
-        "网络安全",
-        "半导体",
-        "密码技术"
+        "人工智能",
+        "算力",
+        "AI应用"
       ],
       "affected_stocks": [
-        "300579.SZ",
-        "688201.SS",
-        "002439.SZ"
+        "002230.SZ",
+        "688111.SS",
+        "300474.SZ"
       ],
-      "importance": 6
+      "importance": 7
     },
     {
-      "title": "对话英诺基金李竹：AI投资非共识才是常态，AI infra未来五年将会有巨大增长",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtck8622137.shtml",
-      "time": "2026-12-04 10:09",
-      "ai_summary": "野村下调三星SK海力士目标价",
-      "impact_analysis": "野村下调三星和SK海力士目标价，理由包括NAND价格下行及美国监管威胁，利空存储芯片板块情绪。A股存储芯片及半导体板块可能受负面映射，但国产替代逻辑下影响有限，需关注价格传导。",
+      "title": "道客宣布完成数亿元Pre-IPO轮系列融资",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947511813.html",
+      "time": "2026-12-04 11:03:47",
+      "ai_summary": "野村下调三星海力士目标价",
+      "impact_analysis": "野村因NAND价格下行风险下调三星、SK海力士目标价，叠加港股芯片股走弱、韩国KOSPI抹去3%涨幅，全球存储链情绪转弱，对A股存储芯片板块形成外部压制。",
       "affected_sectors": [
-        "半导体",
-        "存储芯片"
+        "存储芯片",
+        "半导体"
       ],
       "affected_stocks": [
         "603986.SS",
         "688008.SS",
         "002049.SZ"
       ],
+      "importance": 7
+    },
+    {
+      "title": "农业板块震荡拉升 万向德农涨停",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947486370.html",
+      "time": "2026-12-04 10:21:56",
+      "ai_summary": "李蓓称房地产正逐渐筑底",
+      "impact_analysis": "半夏投资李蓓指出房地产五年下行周期接近尾声，明年更多城市房价上涨，叠加张军扩建议降低购房换房成本，地产链政策预期升温，但短期基本面验证仍需时间。",
+      "affected_sectors": [
+        "房地产",
+        "建材",
+        "家居"
+      ],
+      "affected_stocks": [
+        "600048.SS",
+        "001979.SZ",
+        "000002.SZ"
+      ],
       "importance": 6
     },
     {
-      "title": "光峰科技光互连“第三笔”：通过美的基金落子晟联科",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-04/doc-inkaxtci1845329.shtml",
-      "time": "2026-12-04 10:09",
-      "ai_summary": "华泰期货称股指震荡整理化工反弹",
-      "impact_analysis": "华泰期货日报指出股指震荡整理、基础化工反弹，并提及央行行长潘功胜关注金融政策。该信息确认市场短期震荡格局，化工板块反弹或受资金轮动驱动，金融政策信号偏积极但无实质增量。",
+      "title": "野村下调三星电子和SK海力士目标价 维持买入评级",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947501180.html",
+      "time": "2026-12-04 10:44:44",
+      "ai_summary": "欧盟对涉华床垫发起反倾销",
+      "impact_analysis": "欧盟对原产于中国的床垫发起反倾销调查，倾销调查期覆盖2025-2026年，出口占比较高的家居企业面临关税风险，短期对轻工出口板块情绪形成压制。",
       "affected_sectors": [
-        "基础化工",
-        "金融"
+        "家居出口",
+        "轻工制造"
       ],
       "affected_stocks": [
-        "600309.SS",
-        "601398.SS"
+        "603816.SS",
+        "603833.SS",
+        "002572.SZ"
       ],
-      "importance": 5
+      "importance": 6
     },
     {
-      "title": "理想汽车李想：具身智能形成规模化经济价值至少还需五年",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/nextauto/hydt/2026-12-04/doc-inkaxnvn8739878.shtml",
-      "time": "2026-12-04 09:57",
-      "ai_summary": "光大期货金融日报股指成交额1.64万亿",
-      "impact_analysis": "光大期货金融日报显示A股继续震荡，Wind全A持平，成交额1.64万亿元，量能维持但缺乏方向。该数据印证市场处于存量博弈阶段，短期指数上下空间有限，风格轮动为主。",
+      "title": "欧盟对涉华床垫发起反倾销调查",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612043947514144.html",
+      "time": "2026-12-04 11:11:47",
+      "ai_summary": "华虹中微等成立13.85亿创投基金",
+      "impact_analysis": "华虹宏力、中微公司等半导体龙头联合成立13.85亿创投基金，聚焦未上市企业投资，体现产业资本加码半导体生态布局，强化国产替代长期逻辑，利好设备材料链。",
       "affected_sectors": [
-        "大盘指数"
+        "半导体设备",
+        "半导体材料"
       ],
       "affected_stocks": [
-        "000001.SS",
-        "399001.SZ"
+        "688347.SS",
+        "688012.SS",
+        "688123.SS"
       ],
-      "importance": 5
-    },
-    {
-      "title": "MINIMAX-W早盘大涨超43% 发布2.74万亿参数M4模型",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtck8622643.shtml",
-      "time": "2026-12-04 10:10",
-      "ai_summary": "光峰科技通过美的基金投资晟联科",
-      "impact_analysis": "光峰科技通过美的基金落子高速接口IP及互联芯片公司晟联科，显示产业资本加码半导体互联芯片。对光峰科技构成主题催化，同时利好半导体IP及互联芯片板块关注度，但事件级别偏中等。",
-      "affected_sectors": [
-        "半导体",
-        "芯片设计"
-      ],
-      "affected_stocks": [
-        "688007.SS",
-        "688521.SS"
-      ],
-      "importance": 5
-    },
-    {
-      "title": "特朗普称接到美联储主席电话，降息诉求撞上加息预期",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-04/doc-inkaxtcq9642513.shtml",
-      "time": "2026-12-04 10:08",
-      "ai_summary": "英诺基金称AI infra未来五年巨大增长",
-      "impact_analysis": "英诺基金李竹表示AI投资非共识是常态，AI infra未来五年将巨大增长。该观点强化AI基础设施赛道长期逻辑，对A股算力、数据中心、光模块等板块构成情绪支撑，但属观点性信息，短期影响有限。",
-      "affected_sectors": [
-        "AI基础设施",
-        "算力",
-        "光模块"
-      ],
-      "affected_stocks": [
-        "300308.SZ",
-        "300502.SZ",
-        "000977.SZ"
-      ],
-      "importance": 5
-    },
-    {
-      "title": "对话华盖医疗基金首席投资官王珣：2027年AI制药企业估值可能回调",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxnvm1972328.shtml",
-      "time": "2026-12-04 10:05",
-      "ai_summary": "华盖医疗称2027年AI制药估值或回调",
-      "impact_analysis": "华盖医疗首席投资官王珣表示2027年AI制药企业估值可能回调，提示AI制药赛道远期估值风险。对A股AI制药及创新药板块构成中性偏空预期管理，短期影响有限，但需关注情绪传导。",
-      "affected_sectors": [
-        "AI制药",
-        "创新药"
-      ],
-      "affected_stocks": [
-        "300759.SZ",
-        "688180.SS"
-      ],
-      "importance": 4
+      "importance": 6
     }
   ]
 }
