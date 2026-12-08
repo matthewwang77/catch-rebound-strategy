@@ -1,0 +1,197 @@
+{
+  "date": "20261208",
+  "market_summary": "今日消息面整体偏暖，AI产业链（智能体联盟、端侧AI、AI制药）与资源品（有色、稀有金属）形成双主线共振，叠加海关数据显示外需强劲，市场情绪积极，创业板指、深成指涨逾1%，全市场上涨个股近5100只。",
+  "sentiment_impact": "偏多",
+  "news": [
+    {
+      "title": "英伟达、微软与OpenAI将组建新联盟 推动AI智能体互联互通",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949871050.html",
+      "time": "2026-12-08 10:59:52",
+      "ai_summary": "英伟达微软OpenAI组建AI智能体联盟",
+      "impact_analysis": "全球AI巨头联手推动智能体互联互通标准，强化AI应用落地预期，直接提振A股AI智能体、算力及数据要素板块情绪，科技成长主线获催化。",
+      "affected_sectors": [
+        "人工智能",
+        "算力",
+        "数据要素"
+      ],
+      "affected_stocks": [
+        "002230.SZ",
+        "300418.SZ",
+        "603019.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "美国11月新增非农就业数据意外转负，“算力金属”需求爆发价格大涨！稀有金属ETF华富(561800)标的指数盘中涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949881818.html",
+      "time": "2026-12-08 11:14:18",
+      "ai_summary": "美国非农转负叠加算力金属价格大涨",
+      "impact_analysis": "美国就业数据意外转负强化美联储加息周期见顶预期，叠加算力金属需求爆发，稀有金属板块大涨，利好有色资源股及新能源上游材料。",
+      "affected_sectors": [
+        "稀有金属",
+        "有色金属",
+        "新材料"
+      ],
+      "affected_stocks": [
+        "600111.SS",
+        "000831.SZ",
+        "600549.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "房地产板块震荡拉升 光明地产涨停",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949867579.html",
+      "time": "2026-12-08 10:48:09",
+      "ai_summary": "政治局会议定调稳住房地产市场",
+      "impact_analysis": "中央政治局会议明确推动房地产发展新模式基础制度落地、努力稳住房地产市场，政策预期升温，地产及产业链板块获提振。",
+      "affected_sectors": [
+        "房地产",
+        "建筑材料",
+        "家居"
+      ],
+      "affected_stocks": [
+        "600048.SS",
+        "001979.SZ",
+        "000002.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "谷歌开源模型CellGemma引爆AI制药行情，科创医药ETF鹏华涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949872921.html",
+      "time": "2026-12-08 11:04:40",
+      "ai_summary": "谷歌AI模型引爆AI制药行情",
+      "impact_analysis": "谷歌DeepMind开源模型CellGemma在抗癌实验中取得突破，AI制药概念爆发，CXO与创新药板块联动走强，医药生物板块情绪显著回暖。",
+      "affected_sectors": [
+        "AI制药",
+        "CXO",
+        "创新药"
+      ],
+      "affected_stocks": [
+        "603259.SS",
+        "300759.SZ",
+        "688202.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "今年前11个月我国对美国进出口4万亿元 增长8.6%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949865071.html",
+      "time": "2026-12-08 10:41:17",
+      "ai_summary": "前11月对美进出口增长8.6%",
+      "impact_analysis": "海关数据显示我国对主要贸易伙伴进出口全面增长，外需韧性超预期，缓解市场对出口下滑的担忧，利好外贸、港口及制造业板块。",
+      "affected_sectors": [
+        "外贸",
+        "港口航运",
+        "制造业"
+      ],
+      "affected_stocks": [
+        "601919.SS",
+        "600018.SS",
+        "000039.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "英特尔认证三家HBM供应商，启动先进封装生产，科创半导体设备ETF鹏华涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949873831.html",
+      "time": "2026-12-08 11:05:45",
+      "ai_summary": "英特尔认证三家HBM供应商启动先进封装",
+      "impact_analysis": "英特尔完成HBM供应商认证并量产AI芯片先进封装，先进封装与半导体设备需求获确认，提振A股半导体封测及设备板块。",
+      "affected_sectors": [
+        "半导体设备",
+        "先进封装",
+        "HBM概念"
+      ],
+      "affected_stocks": [
+        "002185.SZ",
+        "688072.SS",
+        "603005.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "三星、SK海力士年内再度上调通用存储基板采购价，科创芯片ETF鹏华涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949880656.html",
+      "time": "2026-12-08 11:13:15",
+      "ai_summary": "三星SK海力士再度上调存储基板采购价",
+      "impact_analysis": "存储基板供应紧张，三星、SK海力士年内再度提价15%，存储芯片涨价周期延续，利好A股存储芯片设计及封测环节。",
+      "affected_sectors": [
+        "存储芯片",
+        "半导体",
+        "消费电子"
+      ],
+      "affected_stocks": [
+        "603986.SS",
+        "688008.SS",
+        "002049.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "【解盘】央行25月购金+刚果（金）全面禁钴，有色矿业ETF（159690）、稀有金属ETF（158028）彻底爆发！",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-08/doc-inkcktpu6180742.shtml",
+      "time": "2026-12-08 11:07",
+      "ai_summary": "央行购金叠加刚果金禁钴有色爆发",
+      "impact_analysis": "央行持续购金与刚果（金）全面禁钴形成供给扰动，有色金属板块领涨全市场，黄金、钴、铜等资源品价格共振上行。",
+      "affected_sectors": [
+        "黄金",
+        "钴",
+        "有色金属"
+      ],
+      "affected_stocks": [
+        "600547.SS",
+        "603993.SS",
+        "600988.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "创业板指、深成指均涨逾1% 全市场上涨个股近5100只",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949873119.html",
+      "time": "2026-12-08 11:04:09",
+      "ai_summary": "创业板指深成指均涨逾1%",
+      "impact_analysis": "三大指数集体走强，全市场上涨个股近5100只，赚钱效应显著扩散，市场风险偏好回升，科技成长风格占优。",
+      "affected_sectors": [
+        "大盘指数",
+        "科技成长",
+        "中小盘"
+      ],
+      "affected_stocks": [
+        "399006.SZ",
+        "399001.SZ",
+        "000001.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "10年期国债期货主力合约续刷历史新高 现报110.36元",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612083949867460.html",
+      "time": "2026-12-08 10:49:14",
+      "ai_summary": "10年期国债期货续刷历史新高",
+      "impact_analysis": "债市续创新高反映资金面宽松与避险需求并存，利率下行环境利好高股息及成长股估值，但需关注股债跷跷板效应。",
+      "affected_sectors": [
+        "债券市场",
+        "高股息",
+        "金融"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600036.SS",
+        "601318.SS"
+      ],
+      "importance": 6
+    }
+  ]
+}
