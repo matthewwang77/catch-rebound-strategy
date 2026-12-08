@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-08 15:02",
+  "scan_time": "2026-12-08 15:07",
   "scan_date": "20261208",
   "data_date": "2026-12-08",
   "market": {
     "上证": {
-      "price": 3643.78,
-      "pct": 1.2
+      "price": 3639.86,
+      "pct": 1.09
     },
     "深证": {
-      "price": 10772.98,
-      "pct": 1.64
+      "price": 10760.15,
+      "pct": 1.52
     },
     "创业板": {
       "price": 2301.07,
@@ -19,7 +19,7 @@
   "regime": {
     "status": "bear",
     "label": "2档: 低迷期 — 建议观望",
-    "avg_trend": -1.64,
+    "avg_trend": -1.75,
     "recommended_mode": "bear"
   },
   "modes": {
