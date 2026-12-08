@@ -1,0 +1,18 @@
+{
+  "scan_time": "2026-12-08 10:56",
+  "scan_date": "20261208",
+  "data_date": "2026-12-08",
+  "market": {},
+  "regime": {
+    "status": "neutral",
+    "label": "数据不足，默认非熊市",
+    "avg_trend": 0,
+    "recommended_mode": "strict"
+  },
+  "modes": {
+    "bear": {
+      "count": 0,
+      "candidates": []
+    }
+  }
+}
