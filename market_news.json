@@ -1,194 +1,173 @@
 {
   "date": "20261209",
-  "market_summary": "今日消息面多空交织，国内政策面相对平静，免签延长、长护险推进等对消费和医药板块有结构性提振，但港股大幅下挫及外资对AI贸易的谨慎预期压制风险偏好。A股盘中震荡翻红，宽基ETF放量显示资金逢低布局，整体情绪偏中性。",
-  "sentiment_impact": "中性",
+  "market_summary": "今日消息面多空交织，国内政策聚焦具身智能和AI产业，但外部扰动加剧：美联储加息预期升温、美欧对华科技打压升级、外资在台股大幅净卖出。A股三大指数收跌，成交额不足1.5万亿，市场情绪偏谨慎。",
+  "sentiment_impact": "偏空",
   "news": [
     {
-      "title": "东鹏饮料：电解质饮料赛道竞争加剧 将持续提升产品创新能力",
+      "title": "傲意科技联合奥来德发布力反馈两指夹爪 搭载三维力感知系统",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951029017.html",
-      "time": "2026-12-09 12:54:00",
-      "ai_summary": "港股午盘大跌内房汽车科技齐挫",
-      "impact_analysis": "港股恒指跌1.01%、恒生科技跌1.40%，内房股华润置地跌超12%、汽车股普跌、光通信PCB重挫。港股弱势通过情绪和资金联动传导至A股，地产、汽车、光模块板块承压，需警惕午后A股相关板块跟跌。",
+      "url": "https://finance.eastmoney.com/a/202612093951089153.html",
+      "time": "2026-12-09 15:11:14",
+      "ai_summary": "美联储加息预期压制全球风险偏好",
+      "impact_analysis": "美联储加息预期升温，美元走强，外资流出压力增大，压制A股成长股估值，尤其对科技板块不利。",
       "affected_sectors": [
-        "房地产",
-        "汽车",
-        "光通信",
-        "PCB"
+        "科技",
+        "成长股"
       ],
       "affected_stocks": [
-        "600048.SS",
-        "002594.SZ",
-        "300308.SZ"
+        "000001.SZ",
+        "399006.SZ"
       ],
-      "importance": 8
+      "importance": 9
     },
     {
-      "title": "四方股份：重点布局固态变压器等关键电力电子设备",
+      "title": "山东印发具身智能产业科技创新三年行动计划",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951026821.html",
-      "time": "2026-12-09 12:20:21",
-      "ai_summary": "宽基ETF盘中成交显著放量",
-      "impact_analysis": "科创50ETF易方达成交超60亿元超昨日全天，中证500ETF嘉实成交超35亿元放大超10倍。宽基ETF放量通常指向机构资金逢低布局或调仓，对市场情绪有托底作用，利好大盘企稳及中小盘风格。",
+      "url": "https://finance.eastmoney.com/a/202612093951103367.html",
+      "time": "2026-12-09 15:28:00",
+      "ai_summary": "美欧对华科技打压升级",
+      "impact_analysis": "美国会夹带涉华消极内容，欧盟推贸易工具，科技领域摩擦加剧，半导体、AI等板块承压。",
       "affected_sectors": [
-        "科创板",
-        "中证500",
-        "宽基指数"
-      ],
-      "affected_stocks": [
-        "588080.SS",
-        "159922.SZ"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "亚行：亚太发展中经济体今明两年预计增长5%",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951045329.html",
-      "time": "2026-12-09 13:23:00",
-      "ai_summary": "亚行维持亚太增长预测但警示AI投资风险",
-      "impact_analysis": "亚行报告警示AI投资放缓可能拖累区域增长约1个百分点，若引发金融动荡冲击更大。该风险提示可能压制A股AI算力、半导体等科技板块风险偏好，但影响偏中期，短期情绪扰动有限。",
-      "affected_sectors": [
-        "人工智能",
         "半导体",
-        "算力"
+        "人工智能"
       ],
       "affected_stocks": [
-        "000977.SZ",
-        "688256.SS",
+        "688981.SS",
         "002230.SZ"
       ],
-      "importance": 7
+      "importance": 8
     },
     {
-      "title": "三星电子、SK海力士将在CES 2027上展示最新的AI内存芯片",
+      "title": "中证500ETF嘉实成交额环比上一日增近20倍 创历史天量",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951056222.html",
-      "time": "2026-12-09 14:00:36",
-      "ai_summary": "三星SK海力士CES展示AI内存芯片",
-      "impact_analysis": "三星、SK海力士将在CES 2027展示HBM4E等新一代AI内存芯片，强化AI服务器存储需求预期。对A股存储芯片、先进封装板块构成情绪催化，盘中存储概念已局部回暖，短期板块活跃度有望延续。",
+      "url": "https://finance.eastmoney.com/a/202612093951085887.html",
+      "time": "2026-12-09 15:03:21",
+      "ai_summary": "外资净卖超台股357亿台币",
+      "impact_analysis": "外资在台股大幅净卖出，显示外资对亚太科技股风险偏好下降，可能传导至A股，北向资金流出压力增大。",
       "affected_sectors": [
-        "存储芯片",
-        "半导体",
-        "先进封装"
-      ],
-      "affected_stocks": [
-        "002049.SZ",
-        "688008.SS",
-        "300223.SZ"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "LG Innotek已开始向英特尔供应PC CPU用FC-BGA基板",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951050156.html",
-      "time": "2026-12-09 13:44:11",
-      "ai_summary": "免签延长至2028年旅游板块拉升",
-      "impact_analysis": "中国将49国单方面免签延长至2028年底，入境旅游迎长期利好。旅游酒店板块午后再度拉升，西藏旅游、华天酒店涨停。政策直接提振出行消费预期，旅游、酒店、航空板块短期有情绪催化。",
-      "affected_sectors": [
-        "旅游",
-        "酒店",
-        "航空"
-      ],
-      "affected_stocks": [
-        "600749.SS",
-        "000428.SZ",
-        "600029.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "首个为物理智能体原生设计的世界动作模型 大晓机器人开源开悟世界模型3.2",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951047532.html",
-      "time": "2026-12-09 13:34:11",
-      "ai_summary": "社保基金3.8万亿投资出新规",
-      "impact_analysis": "全国社会保障基金超3.8万亿元投资出新规，涉及风险控制与保值增值。长期资金投资规则优化有利于引导更多长线资金入市，对A股资金面构成中长期利好，短期直接增量有限但信号意义积极。",
-      "affected_sectors": [
-        "大金融",
-        "大盘蓝筹",
-        "长线资金偏好板块"
-      ],
-      "affected_stocks": [
-        "601318.SS",
-        "600036.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "港股午评：恒生指数跌1.01% 恒生科技指数跌1.40%",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951024663.html",
-      "time": "2026-12-09 12:10:12",
-      "ai_summary": "兴业证券王涵称A股估值泡沫已挤净",
-      "impact_analysis": "兴业证券首席经济学家王涵表示A股估值泡沫已基本挤净，具备走出独立行情条件。此类券商首席积极表态有助提振市场信心，对大盘情绪面构成温和利好，但实际影响取决于后续资金跟进。",
-      "affected_sectors": [
-        "券商",
-        "大盘蓝筹"
-      ],
-      "affected_stocks": [
-        "601377.SS",
-        "600030.SS"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "红果短剧负责人调整",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951047765.html",
-      "time": "2026-12-09 13:35:26",
-      "ai_summary": "量子科技概念逆势拉升多股涨停",
-      "impact_analysis": "量子科技概念午后逆势拉升，东信和平直线涨停，大豪科技、大唐电信等多股涨停。题材资金活跃显示市场结构性做多意愿仍在，利好量子通信、信息安全板块短期人气，但需注意题材持续性风险。",
-      "affected_sectors": [
-        "量子科技",
-        "信息安全",
-        "通信"
-      ],
-      "affected_stocks": [
-        "002017.SZ",
-        "600198.SS",
-        "000555.SZ"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "东鹏饮料：印尼生产线2026下半年已开始生产“补水啦”产品",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951028696.html",
-      "time": "2026-12-09 12:49:00",
-      "ai_summary": "花旗上调印度下调台湾AI贸易波动",
-      "impact_analysis": "花旗上调印度市场评级、下调中国台湾市场评级，预计AI贸易波动加剧。外资对AI产业链区域配置的谨慎态度可能间接压制A股AI硬件、半导体板块风险偏好，需关注北向资金流向变化。",
-      "affected_sectors": [
-        "人工智能",
-        "半导体",
-        "消费电子"
+        "电子",
+        "科技"
       ],
       "affected_stocks": [
         "002475.SZ",
-        "300308.SZ",
-        "688981.SS"
+        "300750.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "罗姆开发出适用于AI服务器光通信超小型硅电容",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951072643.html",
+      "time": "2026-12-09 14:34:02",
+      "ai_summary": "中证500ETF成交创历史天量",
+      "impact_analysis": "中证500ETF成交额环比增近20倍，显示资金借道ETF布局中小盘，可能预示风格切换，利好中证500成分股。",
+      "affected_sectors": [
+        "中小盘",
+        "宽基ETF"
+      ],
+      "affected_stocks": [
+        "159922.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "阿联酋推人形机器人ETF 亚美欧41家公司入列成份股",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951077976.html",
+      "time": "2026-12-09 14:43:30",
+      "ai_summary": "阿布扎比主权基金投资国内量化",
+      "impact_analysis": "外资主权基金投资国内量化机构，带来增量资金，提振市场信心，利好A股流动性。",
+      "affected_sectors": [
+        "券商",
+        "金融科技"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "300033.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "法国财长下调经济增长预期 预计2026年GDP增长0.2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951089652.html",
+      "time": "2026-12-09 15:10:29",
+      "ai_summary": "山东印发具身智能三年行动计划",
+      "impact_analysis": "地方政策加码具身智能，推动AI与机器人产业发展，利好机器人、人工智能板块。",
+      "affected_sectors": [
+        "机器人",
+        "人工智能"
+      ],
+      "affected_stocks": [
+        "300024.SZ",
+        "002527.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "ETF两市成交额4591.49亿 较上一交易日减少1572.69亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951087257.html",
+      "time": "2026-12-09 15:03:38",
+      "ai_summary": "外资看好红利资产防御价值",
+      "impact_analysis": "市场波动加大，外资偏好红利资产，利好高股息板块，如银行、公用事业。",
+      "affected_sectors": [
+        "银行",
+        "公用事业"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600900.SS"
       ],
       "importance": 6
     },
     {
-      "title": "汉阳科技Yarbo完成近2亿元融资",
+      "title": "多家头部量化机构确认 获得阿布扎比主权财富基金投资",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612093951026955.html",
-      "time": "2026-12-09 12:23:12",
-      "ai_summary": "长护险覆盖超3.4亿人全面推行",
-      "impact_analysis": "长护险覆盖超3.4亿人、累计460万人享受待遇，制度从试点转向全国全面推行。利好养老健康、保险及医疗服务板块，为银发经济相关产业提供长期需求支撑，短期对保险股有情绪提振。",
+      "url": "https://finance.eastmoney.com/a/202612093951080948.html",
+      "time": "2026-12-09 14:49:50",
+      "ai_summary": "汽车出口同比大增49%",
+      "impact_analysis": "汽车出口高增长，利好汽车产业链，尤其新能源车及零部件出口企业。",
       "affected_sectors": [
-        "保险",
-        "养老产业",
-        "医疗服务"
+        "汽车",
+        "新能源汽车"
       ],
       "affected_stocks": [
-        "601601.SS",
-        "601318.SS",
-        "600763.SS"
+        "002594.SZ",
+        "601127.SS"
       ],
       "importance": 6
+    },
+    {
+      "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951096019.html",
+      "time": "2026-12-09 15:22:13",
+      "ai_summary": "国债期货全线上涨",
+      "impact_analysis": "国债期货上涨，避险情绪升温，资金流向债市，对A股风险偏好形成压制。",
+      "affected_sectors": [
+        "债券",
+        "大盘"
+      ],
+      "affected_stocks": [],
+      "importance": 5
+    },
+    {
+      "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612093951097573.html",
+      "time": "2026-12-09 15:25:41",
+      "ai_summary": "商品期货跌多涨少",
+      "impact_analysis": "商品期货多数下跌，反映需求预期偏弱，利空周期板块，如化工、农产品。",
+      "affected_sectors": [
+        "化工",
+        "农产品"
+      ],
+      "affected_stocks": [
+        "600309.SS",
+        "000876.SZ"
+      ],
+      "importance": 5
     }
   ]
 }
