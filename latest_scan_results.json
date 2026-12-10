@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-10 11:44",
+  "scan_time": "2026-12-10 14:31",
   "scan_date": "20261210",
   "data_date": "2026-12-09",
   "market": {
@@ -18,17 +18,17 @@
   },
   "regime": {
     "status": "neutral",
-    "label": "4档: 发酵期 — 势头良好",
-    "avg_trend": 1.69,
-    "recommended_mode": "loose"
+    "label": "3档: 启动期 — 谨慎入场",
+    "avg_trend": 0.91,
+    "recommended_mode": "strict"
   },
   "modes": {
-    "loose": {
+    "strict": {
       "count": 1,
       "candidates": [
         {
           "code": "003007.SZ",
-          "price": 33.94,
+          "price": 33.47,
           "signal_date": "20261204",
           "pullback_pct": 5.0,
           "limit_days": 3,
