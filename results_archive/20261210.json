@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-10 14:31",
+  "scan_time": "2026-12-10 16:22",
   "scan_date": "20261210",
   "data_date": "2026-12-09",
   "market": {
@@ -28,7 +28,7 @@
       "candidates": [
         {
           "code": "003007.SZ",
-          "price": 33.47,
+          "price": 33.48,
           "signal_date": "20261204",
           "pullback_pct": 5.0,
           "limit_days": 3,
