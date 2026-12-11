@@ -1,0 +1,182 @@
+{
+  "date": "20261211",
+  "market_summary": "今日消息面多空交织：中央经济工作会议精神持续发酵，政策逆周期调节预期强化；但隔夜美股大跌、美联储加息及美国核心CPI回升压制全球风险偏好，A股科技板块重挫，大消费逆势走强。",
+  "sentiment_impact": "偏空",
+  "news": [
+    {
+      "title": "贵州：支持贵阳贵安打造数智产业集群 加快发展壮大电子信息制造业",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953317173.html",
+      "time": "2026-12-11 11:18:47",
+      "ai_summary": "中央经济工作会议定调积极，强化科技与内需",
+      "impact_analysis": "会议明确扩大内需、就业优先，财政货币产业协同发力，有助稳定市场对政策托底的预期，但短期科技股受外部冲击回调，政策利好或需时间消化。",
+      "affected_sectors": [
+        "科技",
+        "消费",
+        "基建"
+      ],
+      "affected_stocks": [
+        "000063.SZ",
+        "600519.SS"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "财信证券袁闯：资本市场逆周期调节将持续发力 以推动市场平稳健康运行",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953313492.html",
+      "time": "2026-12-11 11:14:00",
+      "ai_summary": "美联储加息致美股大跌，压制A股风险偏好",
+      "impact_analysis": "隔夜美股三大股指跌约3%，特朗普炮轰美联储，全球风险资产承压，A股科技股领跌，外资流出压力增大，短期指数承压。",
+      "affected_sectors": [
+        "科技",
+        "外资重仓"
+      ],
+      "affected_stocks": [
+        "300750.SZ",
+        "002475.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "河南印发三年行动计划 发力新一代智能制造",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953292875.html",
+      "time": "2026-12-11 10:34:57",
+      "ai_summary": "美国核心CPI回升至2.9%，通胀黏性强化加息预期",
+      "impact_analysis": "核心CPI超预期回升，强化美联储加息路径，美元走强压制人民币资产，外资流出压力加大，利空A股整体估值。",
+      "affected_sectors": [
+        "大盘",
+        "外资重仓"
+      ],
+      "affected_stocks": [
+        "600036.SS",
+        "000858.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "华源证券孙苏雨：政策协同发力 为经济发展搭建清晰的顶层指引",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953318144.html",
+      "time": "2026-12-11 11:21:00",
+      "ai_summary": "科创50跌3.63%，科技股领跌大消费走强",
+      "impact_analysis": "科技板块受美股AI担忧及华为算力回落拖累重挫，资金切换至消费防御，市场风格再平衡，短期指数分化加剧。",
+      "affected_sectors": [
+        "半导体",
+        "消费",
+        "农业"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "600887.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "霍尔木兹海峡航运受阻推高粮食进口国成本，粮食ETF博时跟踪指数早盘一度涨近1%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953292229.html",
+      "time": "2026-12-11 10:34:14",
+      "ai_summary": "宽基ETF午盘放量，资金逆势抄底",
+      "impact_analysis": "创业板ETF和科创50ETF显著放量，显示部分资金逢低布局，有助缓解科技板块抛压，但能否持续需观察。",
+      "affected_sectors": [
+        "创业板",
+        "科创板"
+      ],
+      "affected_stocks": [
+        "159915.SZ",
+        "588080.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "擎天租发布“三网两力一机制”机器人生产力服务网络",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953308225.html",
+      "time": "2026-12-11 11:03:00",
+      "ai_summary": "霍尔木兹海峡航运受阻，粮食安全主题升温",
+      "impact_analysis": "航运受阻推高粮食进口成本，农业种植板块活跃，金健米业等涨停，粮食安全主题短期受资金追捧，但持续性存疑。",
+      "affected_sectors": [
+        "农业种植",
+        "粮食"
+      ],
+      "affected_stocks": [
+        "600127.SS",
+        "300313.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "科创50指数下跌3.63% 大消费板块走强 科技股领跌",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953322069.html",
+      "time": "2026-12-11 11:30:10",
+      "ai_summary": "美国德州推迟AI项目，引发数据中心担忧",
+      "impact_analysis": "德州推迟18个AI项目，引发对全球数据中心建设放缓的担忧，A股算力、半导体板块承压，短期科技股情绪受挫。",
+      "affected_sectors": [
+        "算力",
+        "半导体",
+        "数据中心"
+      ],
+      "affected_stocks": [
+        "000977.SZ",
+        "603019.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "国投证券、深证信息联合发布国内首个生物制造产业证券市场指数",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953294144.html",
+      "time": "2026-12-11 10:36:18",
+      "ai_summary": "沪银主力大跌8%，贵金属板块重挫",
+      "impact_analysis": "美国通胀韧性强化加息预期，贵金属价格大跌，A股黄金白银板块承压，资金从避险资产流出，利空相关板块。",
+      "affected_sectors": [
+        "贵金属",
+        "黄金"
+      ],
+      "affected_stocks": [
+        "600547.SS",
+        "601899.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "良品铺子：7.0新鲜健康食品门店尚处于试点打磨阶段 审慎确定后续拓店节奏",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953298296.html",
+      "time": "2026-12-11 10:46:00",
+      "ai_summary": "河南印发智能制造三年行动计划",
+      "impact_analysis": "河南发力新一代智能制造，目标2028年建成工业大模型矩阵，利好工业自动化、人工智能及智能制造板块。",
+      "affected_sectors": [
+        "智能制造",
+        "人工智能",
+        "工业自动化"
+      ],
+      "affected_stocks": [
+        "300124.SZ",
+        "002415.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "万联证券郦彬：统筹近中远期战略 制度红利托举经济与市场向新跃升",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612113953305431.html",
+      "time": "2026-12-11 11:01:00",
+      "ai_summary": "贵州支持低空经济全产业链发展",
+      "impact_analysis": "贵州支持贵阳贵安构建低空飞行器整机制造全产业链，拓展低空物流场景，利好低空经济、无人机板块。",
+      "affected_sectors": [
+        "低空经济",
+        "无人机",
+        "航空制造"
+      ],
+      "affected_stocks": [
+        "002526.SZ",
+        "300034.SZ"
+      ],
+      "importance": 6
+    }
+  ]
+}
