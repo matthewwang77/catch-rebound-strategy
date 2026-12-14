@@ -4430,6 +4430,29 @@
       "why_wrong": null,
       "missed_signal": null,
       "lesson": null
+    },
+    {
+      "date": "20261214",
+      "signal_date": "20261204",
+      "mode": "strict",
+      "entry_price": 33.24,
+      "pullback_pct": 5.0,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量仅为涨停日33%，缩量充分但今日量比0.65x仍偏冷，OBV上升显示资金未离场。\n- 价：MA5=33.18获支撑，MA20=32.95为关键防线，距20日高39.63回调5%属浅调。\n- 形：3连板后缩量横盘整理，MACD死叉向下，形态偏弱未破坏。\n- 时：回调9天，窗口偏长，需尽快放量确认，否则动能衰减。\n- 仓位建议：2成仓（启动期3档，谨慎）\n- 反弹概率：中（30-60%）\n- 最终结论：【观望】——缩量企稳但MACD死叉+回调偏浅，等回踩MA20放量确认再介入。",
+      "sentiment": "启动期3档，谨慎",
+      "position": "2成仓",
+      "opinion": "【观望】——缩量企稳但MACD死叉+回调偏浅，等回踩MA20放量确认再介入。",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
     }
   ]
 }

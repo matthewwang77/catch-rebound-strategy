@@ -1,0 +1,197 @@
+{
+  "date": "20261214",
+  "market_summary": "今日消息面整体偏暖，汽车出口首破千万辆、智能驾驶和固态电池产业化提速、算力投资加码等产业利好密集，叠加中央经济工作会议强调扩内需，市场风险偏好回升，汽车、游戏传媒、化工、电力设备等板块领涨。",
+  "sentiment_impact": "偏多",
+  "news": [
+    {
+      "title": "有研硅：今年前三季度刻蚀设备用硅单晶及部件等产品销售收入全线增长",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954494582.html",
+      "time": "2026-12-14 09:49:00",
+      "ai_summary": "中央经济工作会议扩内需",
+      "impact_analysis": "会议定调总量政策趋稳、扩内需与促转型为主线，为消费和制造业投资提供政策支撑，市场对稳增长预期升温，利好顺周期及消费板块。",
+      "affected_sectors": [
+        "大消费",
+        "顺周期",
+        "新质生产力"
+      ],
+      "affected_stocks": [
+        "600519.SS",
+        "000858.SZ",
+        "601888.SS"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "港股汽车板块集体走强 港股通汽车ETF易方达涨3.89%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954517350.html",
+      "time": "2026-12-14 10:17:32",
+      "ai_summary": "汽车出口首破千万辆",
+      "impact_analysis": "1-11月汽车出口首破千万辆，验证外需韧性，直接提振汽车整车及零部件板块情绪，港股汽车股大涨传导至A股，产业链出口链标的受益。",
+      "affected_sectors": [
+        "汽车整车",
+        "汽车零部件",
+        "新能源汽车"
+      ],
+      "affected_stocks": [
+        "002594.SZ",
+        "601127.SS",
+        "600104.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "DDR5芯片现货价格下跌近10% 但零售市场尚未同步降温",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954520088.html",
+      "time": "2026-12-14 10:43:00",
+      "ai_summary": "固态电池量产倒计时",
+      "impact_analysis": "固态电池标准年底交卷、量产倒计时，电池板块全线走强，创业板指拉升逾1%，产业化预期强化将带动锂电材料及设备环节估值修复。",
+      "affected_sectors": [
+        "锂电池",
+        "固态电池",
+        "锂电设备"
+      ],
+      "affected_stocks": [
+        "300750.SZ",
+        "002460.SZ",
+        "300014.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "美联储今起重启“购债”叠加年末购金热！黄金股ETF永赢盘中涨2%，机构称修复窗口有望延续",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954530224.html",
+      "time": "2026-12-14 10:37:55",
+      "ai_summary": "全国算力投资达2万亿",
+      "impact_analysis": "全国算力项目总投资达2万亿，云计算、智算中心、液冷概念走强，算力基建高景气确认，利好IDC、服务器及光模块等算力产业链。",
+      "affected_sectors": [
+        "算力基建",
+        "云计算",
+        "液冷服务器"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "000977.SZ",
+        "603019.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "株冶集团：看好上游资源布局 持续筛选优质标的",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954501643.html",
+      "time": "2026-12-14 09:54:00",
+      "ai_summary": "虚拟电厂入市提速",
+      "impact_analysis": "两部门推动虚拟电厂入市提速，电网设备ETF涨1.88%，电力市场化改革加速，利好电网设备、虚拟电厂及电力信息化相关标的。",
+      "affected_sectors": [
+        "电网设备",
+        "虚拟电厂",
+        "电力信息化"
+      ],
+      "affected_stocks": [
+        "600406.SS",
+        "300682.SZ",
+        "002028.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "智能驾驶催化密集 智能汽车ETF易方达涨2.28%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954515757.html",
+      "time": "2026-12-14 10:06:33",
+      "ai_summary": "特种化工集团组建",
+      "impact_analysis": "特种化工集团组建引爆化工板块，叠加内需利好与估值低位，化工ETF涨超2%，行业整合预期提升龙头估值，氟化工、锂电材料领涨。",
+      "affected_sectors": [
+        "化工",
+        "氟化工",
+        "锂电材料"
+      ],
+      "affected_stocks": [
+        "600309.SS",
+        "002407.SZ",
+        "600160.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "AI漫剧产业化提速催化游戏板块，游戏ETF华泰柏瑞涨超2.74%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954498430.html",
+      "time": "2026-12-14 09:50:10",
+      "ai_summary": "AI漫剧产业化催化游戏",
+      "impact_analysis": "AI漫剧产业化提速、规模有望达400亿，叠加GPT-6.3加速AI游戏落地，游戏传媒板块大涨，AI应用端商业化预期升温，板块关注度显著提升。",
+      "affected_sectors": [
+        "游戏",
+        "传媒",
+        "AI应用"
+      ],
+      "affected_stocks": [
+        "002555.SZ",
+        "300418.SZ",
+        "002624.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "一瓶黄酒卖2000块 绍兴大佬搅动百亿资本",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954518747.html",
+      "time": "2026-12-14 10:24:00",
+      "ai_summary": "美联储重启购债黄金走强",
+      "impact_analysis": "美联储今起重启购债叠加年末购金热，黄金股ETF涨2%，流动性宽松预期与央行买盘支撑金价，黄金珠宝及贵金属板块受益。",
+      "affected_sectors": [
+        "黄金",
+        "贵金属",
+        "珠宝首饰"
+      ],
+      "affected_stocks": [
+        "600547.SS",
+        "601899.SS",
+        "002867.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954502428.html",
+      "time": "2026-12-14 09:59:37",
+      "ai_summary": "L3自动驾驶量产元年",
+      "impact_analysis": "机构预测2027年有望成为L3级自动驾驶量产元年，智能驾驶催化密集，智能汽车ETF涨超2%，激光雷达、域控制器等智能化环节受益。",
+      "affected_sectors": [
+        "智能驾驶",
+        "激光雷达",
+        "汽车电子"
+      ],
+      "affected_stocks": [
+        "002920.SZ",
+        "688326.SS",
+        "002906.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "华大智造：时空组学技术在脑研究领域取得多项突破性贡献",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612143954531371.html",
+      "time": "2026-12-14 10:39:00",
+      "ai_summary": "猪价中枢有望抬升",
+      "impact_analysis": "大雪降温备货与产能去化共振，中金预计2026年猪价中枢抬升，畜牧养殖ETF放量三连升，养殖板块盈利预期改善，周期资金关注度提升。",
+      "affected_sectors": [
+        "生猪养殖",
+        "畜牧养殖",
+        "饲料"
+      ],
+      "affected_stocks": [
+        "002714.SZ",
+        "300498.SZ",
+        "000876.SZ"
+      ],
+      "importance": 6
+    }
+  ]
+}
