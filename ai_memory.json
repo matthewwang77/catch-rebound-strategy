@@ -4453,6 +4453,54 @@
       "why_wrong": null,
       "missed_signal": null,
       "lesson": null
+    },
+    {
+      "date": "20261215",
+      "signal_date": "20261204",
+      "mode": "strict",
+      "entry_price": 32.24,
+      "pullback_pct": 5.0,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量仅涨停日28%，缩量充分但量比0.71x显示增量资金未进场，OBV上升说明主力未出货。\n- 价：现价32.24跌破MA5/MA10，勉强守MA20（32.89）下方，布林中轨失守，支撑看29.51下轨。\n- 形：3连板后缩量回调10天、幅度仅5%，属强势整理但未回踩到位，MACD死叉柱扩大，形态偏弱。\n- 时：回调10天已超常规5-8天窗口，时间换空间接近极限，但缺放量确认信号。\n- 仓位建议：2成仓（启动期3档，谨慎）\n- 反弹概率：中（30-60%）\n- 最终结论：【观望】——缩量守MA20但MACD死叉未修复、回调偏浅，等放量站回MA10（33.25）再介入。",
+      "sentiment": "启动期3档，谨慎",
+      "position": "2成仓",
+      "opinion": "【观望】——缩量守MA20但MACD死叉未修复、回调偏浅，等放量站回MA10（33.25）再介入。",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
+    }
+  ],
+  "002815.SZ": [
+    {
+      "date": "20261215",
+      "signal_date": "20261214",
+      "mode": "strict",
+      "entry_price": 15.68,
+      "pullback_pct": 14.8,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量仅为涨停日30%，缩量充分；OBV上升，资金未明显出逃。\n- 价：跌破MA5/MA10，MA20（15.30）为关键支撑，现价15.68距支撑仅2.4%。\n- 形：3连板后回调14.8%，属强势股缩量回踩形态，MACD金叉向上。\n- 时：回调9天，处于5-10天窗口内，但已偏后段，需尽快企稳。\n- 仓位建议：2成仓（启动期3档）\n- 反弹概率：中（30-60%）\n- 最终结论：【观望】",
+      "sentiment": "启动期3档",
+      "position": "2成仓",
+      "opinion": "【观望】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
     }
   ]
 }
