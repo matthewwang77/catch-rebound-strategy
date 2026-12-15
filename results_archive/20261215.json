@@ -1,0 +1,27 @@
+{
+  "scan_time": "2026-12-15 10:01",
+  "scan_date": "20261215",
+  "data_date": "2026-12-15",
+  "market": {},
+  "regime": {
+    "status": "neutral",
+    "label": "数据不足，默认非熊市",
+    "avg_trend": 0,
+    "recommended_mode": "strict"
+  },
+  "modes": {
+    "strict": {
+      "count": 1,
+      "candidates": [
+        {
+          "code": "003007.SZ",
+          "price": 33.35,
+          "signal_date": "20261204",
+          "pullback_pct": 5.0,
+          "limit_days": 3,
+          "entity_ratio": 100.0
+        }
+      ]
+    }
+  }
+}
