@@ -1,0 +1,194 @@
+{
+  "date": "20261215",
+  "market_summary": "今日统计局发布多项经济数据，消费与投资结构优化，但A股主要指数缩量调整，市场情绪偏谨慎。机器人、AI算力等科技板块逆势活跃，资金流向显示结构性机会。",
+  "sentiment_impact": "中性",
+  "news": [
+    {
+      "title": "中科曙光发布scaleX超节点系列",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955590766.html",
+      "time": "2026-12-15 10:45:01",
+      "ai_summary": "中科曙光发布scaleX超节点系列",
+      "impact_analysis": "国产超节点算力产品发布，支持十万亿参数模型训练，彰显国产AI算力进步，利好算力基础设施、服务器、GPU产业链。",
+      "affected_sectors": [
+        "算力基础设施",
+        "服务器",
+        "GPU"
+      ],
+      "affected_stocks": [
+        "603019.SS",
+        "000977.SZ",
+        "688041.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "海光信息正式发布深算四号 面向前沿大模型训练等场景",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955596787.html",
+      "time": "2026-12-15 11:00:41",
+      "ai_summary": "海光信息发布深算四号DCU",
+      "impact_analysis": "新一代AI加速芯片性能大幅提升，支持前沿大模型训练，利好国产算力芯片生态，提振半导体板块信心。",
+      "affected_sectors": [
+        "AI芯片",
+        "半导体",
+        "算力"
+      ],
+      "affected_stocks": [
+        "688041.SS",
+        "603019.SS",
+        "688256.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "国家统计局：改善型消费需求持续释放",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955587753.html",
+      "time": "2026-12-15 10:42:00",
+      "ai_summary": "改善型消费释放，通讯器材零售增15.1%",
+      "impact_analysis": "以旧换新政策效果显著，通讯器材、高能效家电、新能源车渗透率提升，利好消费电子、家电、新能源车产业链。",
+      "affected_sectors": [
+        "消费电子",
+        "家电",
+        "新能源汽车"
+      ],
+      "affected_stocks": [
+        "000725.SZ",
+        "000333.SZ",
+        "300750.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "国家统计局：前11个月知识产权产品投资同比增长9.4%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955602441.html",
+      "time": "2026-12-15 11:14:38",
+      "ai_summary": "高技术产业投资增3.6%，知识产权投资增9.4%",
+      "impact_analysis": "新质生产力投资保持较快增长，高新技术产品出口大增42.3%，利好高技术制造、锂电池等出口链，强化科技成长主线。",
+      "affected_sectors": [
+        "高技术制造",
+        "锂电池",
+        "知识产权"
+      ],
+      "affected_stocks": [
+        "300750.SZ",
+        "002594.SZ",
+        "300124.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "主力资金监控：常山北明净卖出超10亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955593566.html",
+      "time": "2026-12-15 10:51:26",
+      "ai_summary": "主力资金流入机器人，流出国企改革",
+      "impact_analysis": "资金流向显示机器人、汽车零部件获青睐，国企改革、华为产业链、算力工程净流出，市场风格偏向成长制造。",
+      "affected_sectors": [
+        "人形机器人",
+        "汽车零部件",
+        "减速器"
+      ],
+      "affected_stocks": [
+        "002031.SZ",
+        "000559.SZ",
+        "603119.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "多只宽基ETF显著放量成交",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955592123.html",
+      "time": "2026-12-15 10:51:31",
+      "ai_summary": "多只宽基ETF显著放量成交",
+      "impact_analysis": "科创50、中证1000、沪深300等ETF成交放量，显示资金借道ETF布局，可能稳定市场情绪，支撑相关指数。",
+      "affected_sectors": [
+        "宽基指数",
+        "ETF"
+      ],
+      "affected_stocks": [
+        "588080.SS",
+        "588000.SS",
+        "560010.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "科创50指数上涨0.63% 两市半日缩量超1500亿 机器人产业链活跃",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955608146.html",
+      "time": "2026-12-15 11:30:54",
+      "ai_summary": "科创50涨0.63%，机器人产业链活跃",
+      "impact_analysis": "市场缩量分化，科创50逆势上涨，机器人产业链领涨，显示资金聚焦科技成长，但整体量能不足，反弹持续性待观察。",
+      "affected_sectors": [
+        "机器人",
+        "自动化设备",
+        "减速器"
+      ],
+      "affected_stocks": [
+        "300124.SZ",
+        "002472.SZ",
+        "688017.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "美国与印度、越南分别签订新贸易协议 预计推动当地商品大量出口",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955563378.html",
+      "time": "2026-12-15 11:14:47",
+      "ai_summary": "美印、美越签贸易协议，推动商品出口",
+      "impact_analysis": "美国与印度、越南达成贸易协议，可能重塑全球供应链，对中国出口形成竞争压力，但亦可能促进区域贸易转移。",
+      "affected_sectors": [
+        "外贸",
+        "航运",
+        "纺织服装"
+      ],
+      "affected_stocks": [
+        "600018.SS",
+        "601919.SS",
+        "000726.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "AI繁荣正重演次贷危机剧本？美银警示“财富驱动型繁荣”反转风险",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955601770.html",
+      "time": "2026-12-15 11:44:46",
+      "ai_summary": "美银警示AI繁荣类似次贷危机",
+      "impact_analysis": "国际投行警示AI财富效应反转风险，可能引发市场对科技股泡沫的担忧，压制风险偏好，但短期影响有限。",
+      "affected_sectors": [
+        "人工智能",
+        "科技"
+      ],
+      "affected_stocks": [
+        "688256.SS",
+        "002230.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "国家统计局：前11月在线教育、远程医疗等新服务模式加速发展 即时配送平台交易额同比增长17.1%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612153955605351.html",
+      "time": "2026-12-15 11:18:00",
+      "ai_summary": "前11月服务零售额增4.9%，新服务模式加速",
+      "impact_analysis": "服务消费稳步复苏，在线教育、远程医疗等新业态增长较快，利好相关服务板块，但整体消费数据温和，对大盘影响有限。",
+      "affected_sectors": [
+        "在线教育",
+        "远程医疗",
+        "即时配送"
+      ],
+      "affected_stocks": [
+        "300010.SZ",
+        "300253.SZ",
+        "002352.SZ"
+      ],
+      "importance": 5
+    }
+  ]
+}
