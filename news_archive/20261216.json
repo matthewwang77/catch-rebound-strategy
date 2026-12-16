@@ -1,0 +1,184 @@
+{
+  "date": "20261216",
+  "market_summary": "今日消息面整体偏多，科技成长主线强势，创业板指午盘涨1.83%，AI算力、机器人、半导体等板块催化密集，市场风险偏好回升；但协鑫系重挫、部分个股跌停显示局部风险仍存，资金向科技板块集中。",
+  "sentiment_impact": "偏多",
+  "news": [
+    {
+      "title": "机器人板块催化密集 机器人ETF易方达+2.19%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956725670.html",
+      "time": "2026-12-16 11:12:26",
+      "ai_summary": "创业板指午盘涨1.83%，科技股领涨",
+      "impact_analysis": "创业板指半日涨1.83%，科技股领涨，成交额9032亿，显示市场风险偏好回升，资金向成长板块集中，对大盘指数形成直接支撑，短期有望延续结构性行情。",
+      "affected_sectors": [
+        "科技",
+        "半导体",
+        "通信"
+      ],
+      "affected_stocks": [
+        "300750.SZ",
+        "002475.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "通信方向早盘走强 通信ETF易方达涨2.54%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956726960.html",
+      "time": "2026-12-16 11:13:20",
+      "ai_summary": "11月高技术制造业增加值同比增18.3%",
+      "impact_analysis": "高技术制造业增加值同比增18.3%，显示经济结构持续优化，高端制造景气度高，提振市场对科技成长板块的信心，利好创业板及制造业相关板块。",
+      "affected_sectors": [
+        "高端制造",
+        "半导体",
+        "人工智能"
+      ],
+      "affected_stocks": [
+        "300124.SZ",
+        "002371.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "仅1.4%！字节跳动CEO披露视频生成消耗占比",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956737730.html",
+      "time": "2026-12-16 11:40:11",
+      "ai_summary": "国产芯片大模型密集上新，半导体ETF涨超3%",
+      "impact_analysis": "海光信息、中科曙光等国产芯片大模型密集发布，自主可控战略凸显，催化半导体设备及AI算力板块，相关ETF涨超3%，资金关注度提升，利好国产替代主线。",
+      "affected_sectors": [
+        "半导体",
+        "AI算力",
+        "国产芯片"
+      ],
+      "affected_stocks": [
+        "688041.SS",
+        "603019.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "创业板指上涨1.83% 科技股领涨 大消费板块回调",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956736182.html",
+      "time": "2026-12-16 11:30:53",
+      "ai_summary": "海光信息发布深算四号，国产算力自主可控",
+      "impact_analysis": "海光信息发布新一代DCU深算四号，缩小与国际差距，国产算力自主可控战略定位凸显，催化AI芯片及超节点概念，相关ETF上涨，利好国产算力产业链。",
+      "affected_sectors": [
+        "AI芯片",
+        "算力",
+        "国产替代"
+      ],
+      "affected_stocks": [
+        "688041.SS",
+        "603019.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "士泽生物完成逾3亿元D轮融资",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956714756.html",
+      "time": "2026-12-16 10:58:15",
+      "ai_summary": "机器人板块催化密集，ETF涨超2%",
+      "impact_analysis": "OpenAI新模型推动具身智能发展，国内政策支持，机器人板块延续活跃，ETF涨超2%，鸣志电器等涨停，产业趋势明确，短期情绪催化明显。",
+      "affected_sectors": [
+        "机器人",
+        "具身智能",
+        "智能制造"
+      ],
+      "affected_stocks": [
+        "603728.SS",
+        "002472.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "国产芯片、大模型迎来新一轮密集“上新”，科创半导体设备ETF鹏华涨超3%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956734883.html",
+      "time": "2026-12-16 11:24:46",
+      "ai_summary": "全球半导体设备出货创新高，ETF涨超2.6%",
+      "impact_analysis": "全球半导体设备出货连续三季度创新高，台积电追加投资，先进制程资本开支强劲，利好半导体设备板块，ETF涨超2.6%，国产设备商受益。",
+      "affected_sectors": [
+        "半导体设备",
+        "半导体材料"
+      ],
+      "affected_stocks": [
+        "002371.SZ",
+        "688012.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "DeepSeek于12月14日晚发布V4.1-Flash模型，创业板算力ETF天弘标的指数昨日收盘跌0.18%，申购超1亿份",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956727060.html",
+      "time": "2026-12-16 11:14:39",
+      "ai_summary": "主力资金监控：寒武纪净卖出超8亿",
+      "impact_analysis": "主力资金净流入CPO、光通信，净流出国企改革、算力工程超76亿，寒武纪遭净卖出超8亿，显示资金高低切换，算力板块内部分化，关注光通信等细分。",
+      "affected_sectors": [
+        "CPO",
+        "光通信",
+        "国企改革"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "688256.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "具身评测成绩大幅上升！机器人ETF天弘逆市上涨超1%，申购达300万份为深市同标的第一",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956724923.html",
+      "time": "2026-12-16 11:11:55",
+      "ai_summary": "协鑫系重挫，2家A股一字跌停",
+      "impact_analysis": "协鑫集成、协鑫能科一字跌停，港股协鑫科技跌超24%，引发市场对相关板块及债务风险担忧，可能拖累新能源、光伏板块情绪，需警惕局部风险扩散。",
+      "affected_sectors": [
+        "光伏",
+        "新能源"
+      ],
+      "affected_stocks": [
+        "002506.SZ",
+        "002015.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "大模型迭代与国产算力共振 创业板人工智能ETF易方达涨2.45%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956725919.html",
+      "time": "2026-12-16 11:13:49",
+      "ai_summary": "公募基金发行热潮，本周47只新基认购",
+      "impact_analysis": "本周47只新基开启认购，环比增14.63%，显示机构对来年行情布局积极，增量资金有望入场，对市场资金面形成支撑，利好整体市场情绪。",
+      "affected_sectors": [
+        "券商",
+        "大金融"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "300059.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "协鑫系重挫：2家A股公司一字跌停，2家港股跌超24%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612163956733928.html",
+      "time": "2026-12-16 11:23:20",
+      "ai_summary": "国开行前11月发放基础设施贷款超1.4万亿",
+      "impact_analysis": "国开行基础设施贷款超1.4万亿，投融资占比提升，显示政策对基建支持力度加大，利好基建产业链，稳增长预期强化，对大盘指数有支撑作用。",
+      "affected_sectors": [
+        "基建",
+        "建筑",
+        "建材"
+      ],
+      "affected_stocks": [
+        "601668.SS",
+        "600585.SS"
+      ],
+      "importance": 6
+    }
+  ]
+}
