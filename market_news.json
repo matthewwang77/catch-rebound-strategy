@@ -1,183 +1,191 @@
 {
   "date": "20261217",
-  "market_summary": "今日消息面整体偏多，上海出台“人工智能+消费”行动方案，推动AI与消费深度融合，提振科技成长板块；同时AI手机、人形机器人等概念活跃，但市场成交额缩量，显示资金博弈激烈。",
-  "sentiment_impact": "偏多",
+  "market_summary": "今日消息面多空交织，国内商品期货大面积涨停凸显能源化工品强势，中美经贸磋商延期释放缓和信号，但美国拟禁中国汽车及芯片合作不确定性仍存；A股缩量震荡，消费电子领涨，外资对消费股配置偏低但关注龙头。",
+  "sentiment_impact": "中性",
   "news": [
     {
-      "title": "开普勒机器人接入OpenAI GPT-6.3 Astra 具身智能能力实现较大提升",
+      "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957858225.html",
-      "time": "2026-12-17 14:12:00",
-      "ai_summary": "上海印发AI+消费行动方案",
-      "impact_analysis": "政策直接利好AI应用端，推动智能终端、机器人等消费场景落地，提振科技成长板块情绪，但具体效果需观察后续执行。",
+      "url": "https://finance.eastmoney.com/a/202612173957894481.html",
+      "time": "2026-12-17 15:16:01",
+      "ai_summary": "中美经贸磋商联合安排进一步延期",
+      "impact_analysis": "关税休战延期降低贸易摩擦不确定性，稳定出口链预期，利好机电、纺织等对美出口板块，但具体细节待明确。",
       "affected_sectors": [
-        "人工智能",
-        "消费电子",
-        "机器人"
+        "机电产品",
+        "纺织服装",
+        "航运港口"
       ],
       "affected_stocks": [
-        "002230.SZ",
-        "688169.SS",
-        "300124.SZ"
+        "000333.SZ",
+        "002832.SZ",
+        "601919.SS"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "国内商品期货收盘 主力合约大面积飘红",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612173957884339.html",
+      "time": "2026-12-17 15:00:04",
+      "ai_summary": "国内商品期货主力合约大面积涨停",
+      "impact_analysis": "能源化工品集体涨停反映供给紧张与成本推动，将强化A股石化、化纤板块盈利改善预期，但需警惕下游成本压力及通胀传导。",
+      "affected_sectors": [
+        "石油石化",
+        "基础化工",
+        "化纤"
+      ],
+      "affected_stocks": [
+        "600028.SS",
+        "000301.SZ",
+        "600346.SS"
       ],
       "importance": 8
     },
     {
-      "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+      "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957849852.html",
-      "time": "2026-12-17 14:03:24",
-      "ai_summary": "10年期国债收益率破位新低",
-      "impact_analysis": "无风险利率下行提升高股息资产吸引力，利好红利低波板块，同时宽松预期对大盘指数形成支撑。",
+      "url": "https://finance.eastmoney.com/a/202612173957905695.html",
+      "time": "2026-12-17 15:34:23",
+      "ai_summary": "美参议院法案拟禁中国汽车输美至2042年",
+      "impact_analysis": "法案若落地将长期封锁中国汽车进入美国市场，压制整车及零部件出口预期，但中方回应强硬，短期情绪偏空。",
       "affected_sectors": [
-        "银行",
-        "公用事业",
-        "高股息"
+        "汽车整车",
+        "汽车零部件"
       ],
       "affected_stocks": [
-        "601398.SS",
-        "600900.SS",
-        "601088.SS"
+        "002594.SZ",
+        "601633.SS",
+        "600104.SS"
       ],
       "importance": 8
     },
     {
-      "title": "HBM不再一套通吃！SK海力士STCO研究表明：不同AI业务要配不同内存",
+      "title": "国家移民管理局推出6项措施支持海南自贸港 新增20国免签入境海南",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957838343.html",
-      "time": "2026-12-17 13:35:51",
-      "ai_summary": "机构预测AI手机出货超7亿",
-      "impact_analysis": "端侧AI加速渗透，AI手机、AI眼镜等消费电子需求增长确定性高，利好产业链上游芯片、光学、声学等环节。",
+      "url": "https://finance.eastmoney.com/a/202612173957884674.html",
+      "time": "2026-12-17 15:01:36",
+      "ai_summary": "海南自贸港新增20国免签入境",
+      "impact_analysis": "免签范围扩大直接利好海南旅游、免税及航空客流，政策持续加码自贸港建设，提振相关板块情绪。",
       "affected_sectors": [
-        "消费电子",
-        "半导体"
+        "旅游酒店",
+        "免税",
+        "航空机场"
       ],
       "affected_stocks": [
-        "002475.SZ",
-        "002241.SZ",
+        "601888.SS",
+        "600029.SS",
+        "000796.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "中美G20期间商定推进的芯片合作细节有哪些？外交部回应",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612173957903683.html",
+      "time": "2026-12-17 15:30:17",
+      "ai_summary": "外交部回应中美芯片合作细节",
+      "impact_analysis": "芯片合作细节未明，美方态度仍存变数，半导体板块短期受情绪扰动，国产替代逻辑强化。",
+      "affected_sectors": [
+        "半导体",
+        "芯片设计"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "002371.SZ",
         "603501.SS"
       ],
       "importance": 7
     },
     {
-      "title": "上海：支持东方明珠AI微短剧中试基地建设与运营",
+      "title": "芯片业明年大考？华尔街老将：AI热潮恐重蹈互联网泡沫覆辙！",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957853030.html",
-      "time": "2026-12-17 13:59:38",
-      "ai_summary": "人形机器人概念再度拉升",
-      "impact_analysis": "机器人板块情绪高涨，叠加上海政策支持具身智能，产业趋势明确，但短期涨幅较大需注意波动。",
+      "url": "https://finance.eastmoney.com/a/202612173957905056.html",
+      "time": "2026-12-17 15:39:07",
+      "ai_summary": "华尔街警告AI热潮或重蹈互联网泡沫",
+      "impact_analysis": "海外AI泡沫论调升温，可能压制A股算力、AI应用等高位板块风险偏好，引发获利回吐。",
       "affected_sectors": [
-        "机器人",
-        "智能制造"
+        "人工智能",
+        "算力租赁",
+        "通信设备"
       ],
       "affected_stocks": [
-        "300124.SZ",
-        "002472.SZ",
-        "603728.SS"
+        "000977.SZ",
+        "300308.SZ",
+        "603019.SS"
       ],
       "importance": 7
     },
     {
-      "title": "美国四州起诉Anthropic等AI巨头 指控高风险技术或威胁公共安全",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957842279.html",
-      "time": "2026-12-17 14:09:25",
-      "ai_summary": "部分宽基ETF午后放量",
-      "impact_analysis": "科创50、中证500等ETF放量，显示资金逆势布局成长板块，可能带动指数企稳反弹。",
+      "title": "中东冲突逆转全球煤炭需求下降趋势，IEA预计今年消费量将创历史新高",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfs0955531.shtml",
+      "time": "2026-12-17 15:09",
+      "ai_summary": "IEA预计全球煤炭需求创历史新高",
+      "impact_analysis": "煤炭需求预期提升叠加中东冲突扰动能源供给，利好煤炭开采及煤化工板块盈利预期。",
       "affected_sectors": [
-        "科创板",
-        "中小盘"
+        "煤炭",
+        "煤化工"
       ],
       "affected_stocks": [
-        "588000.SS",
-        "510500.SS"
+        "601088.SS",
+        "600188.SS",
+        "600348.SS"
       ],
-      "importance": 6
+      "importance": 7
     },
     {
-      "title": "260万辆新能源车到脱保期！电池“换不起修不了”困局求解",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957568758.html",
-      "time": "2026-12-17 14:16:00",
-      "ai_summary": "AI循环融资担忧升温",
-      "impact_analysis": "若AI收入依赖循环融资，可能引发市场对AI泡沫的担忧，压制科技股风险偏好，需警惕情绪传导。",
+      "title": "摩根大通：欧美投资者对中国消费股配置仍明显偏低 聚焦茅台、美的及瑞幸等",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-17/doc-inkemqfz3736434.shtml",
+      "time": "2026-12-17 15:09",
+      "ai_summary": "摩根大通称外资对中国消费股配置偏低",
+      "impact_analysis": "外资低配消费股暗示潜在回流空间，龙头如茅台、美的受关注，但终端需求疲弱制约反弹高度。",
       "affected_sectors": [
-        "人工智能",
-        "半导体"
+        "食品饮料",
+        "家用电器"
       ],
       "affected_stocks": [
-        "688041.SS",
-        "002230.SZ"
+        "600519.SS",
+        "000333.SZ",
+        "600690.SS"
       ],
-      "importance": 6
+      "importance": 7
     },
     {
-      "title": "塞尔维亚军工厂爆炸现场明火已扑灭",
+      "title": "ETF两市成交额4263.40亿 较上一交易日减少364.21亿",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957842657.html",
-      "time": "2026-12-17 13:42:28",
-      "ai_summary": "新能源车电池脱保潮来临",
-      "impact_analysis": "260万辆新能源车脱保，电池维修更换需求爆发，利好电池回收、后市场服务板块。",
+      "url": "https://finance.eastmoney.com/a/202612173957886531.html",
+      "time": "2026-12-17 15:02:39",
+      "ai_summary": "ETF两市成交额减少364亿",
+      "impact_analysis": "股票型ETF成交缩量显示资金观望情绪升温，但债券ETF增加反映避险需求，市场短期震荡格局延续。",
       "affected_sectors": [
-        "新能源汽车",
-        "电池回收"
-      ],
-      "affected_stocks": [
-        "002812.SZ",
-        "300750.SZ"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "新手机装上“旧内存” 明年出货或超5000万部",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957859198.html",
-      "time": "2026-12-17 14:22:06",
-      "ai_summary": "存储芯片涨价冲击入门手机",
-      "impact_analysis": "内存涨价挤压低端手机出货，利好存储芯片龙头，但压制手机产业链低端环节。",
-      "affected_sectors": [
-        "半导体",
-        "消费电子"
-      ],
-      "affected_stocks": [
-        "603986.SS",
-        "002049.SZ"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "机构预测2026年全球AI手机出货量将超7.22亿台，消费电子ETF鹏华涨超2%",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957838474.html",
-      "time": "2026-12-17 13:37:51",
-      "ai_summary": "上海支持AI微短剧中试基地",
-      "impact_analysis": "政策推动AI与文旅融合，利好传媒、短剧、数字文娱等板块，但影响偏局部。",
-      "affected_sectors": [
-        "传媒",
-        "旅游"
-      ],
-      "affected_stocks": [
-        "300364.SZ",
-        "600637.SS"
-      ],
-      "importance": 5
-    },
-    {
-      "title": "《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》公布",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957837652.html",
-      "time": "2026-12-17 13:33:04",
-      "ai_summary": "上海鼓励AI产品金融支持",
-      "impact_analysis": "金融支持AI消费，利好消费金融、AI硬件销售，但政策落地需时间，影响温和。",
-      "affected_sectors": [
-        "消费金融",
-        "人工智能"
+        "券商",
+        "宽基ETF"
       ],
       "affected_stocks": [
         "600030.SS",
-        "002230.SZ"
+        "510300.SS"
       ],
-      "importance": 5
+      "importance": 6
+    },
+    {
+      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
+      "time": "2026-12-17 15:00:23",
+      "ai_summary": "A股三大指数涨跌不一成交不足1.4万亿",
+      "impact_analysis": "缩量分化显示市场追高意愿不足，消费电子领涨但持续性存疑，短期指数或维持震荡整理。",
+      "affected_sectors": [
+        "消费电子",
+        "通信设备",
+        "贵金属"
+      ],
+      "affected_stocks": [
+        "002475.SZ",
+        "000063.SZ",
+        "600547.SS"
+      ],
+      "importance": 6
     }
   ]
 }
