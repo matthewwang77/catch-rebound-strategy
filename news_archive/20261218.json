@@ -1,0 +1,193 @@
+{
+  "date": "20261218",
+  "market_summary": "今日消息面整体偏暖，半导体产业链在台积电扩产、费城半导体指数重返牛市等利好刺激下领涨，但创业板指冲高回落显示市场分歧仍存，成交缩量显示资金追高意愿有限。",
+  "sentiment_impact": "偏多",
+  "news": [
+    {
+      "title": "量化巨头Two Sigma创始人酝酿股权出售，寻求远超200亿美元公司估值",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958862327.html",
+      "time": "2026-12-18 10:37:51",
+      "ai_summary": "台积电再投1600亿建先进晶圆厂",
+      "impact_analysis": "台积电巨额资本开支强化全球半导体设备需求预期，直接利好A股半导体设备及材料板块，带动相关ETF资金流入，提升板块估值中枢。",
+      "affected_sectors": [
+        "半导体设备",
+        "半导体材料",
+        "晶圆制造"
+      ],
+      "affected_stocks": [
+        "002371.SZ",
+        "688012.SS",
+        "688072.SS"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "华尔街科技老将清仓英伟达",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958856648.html",
+      "time": "2026-12-18 10:45:09",
+      "ai_summary": "费城半导体指数重返技术性牛市",
+      "impact_analysis": "美股芯片股自低点反弹超20%，提振全球半导体风险偏好，A股半导体板块情绪受催化，设备与设计方向领涨，短期有望延续强势。",
+      "affected_sectors": [
+        "半导体",
+        "芯片设计",
+        "半导体设备"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "603986.SS",
+        "002049.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "中信金石等在青岛成立睿脑股权投资合伙企业，出资额2.02亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958854190.html",
+      "time": "2026-12-18 10:26:47",
+      "ai_summary": "野村称2027年半导体设备订单饱满",
+      "impact_analysis": "外资机构明确看多设备龙头订单能见度，叠加ETF连续吸金，强化市场对半导体设备高景气延续的预期，龙头股获资金集中关注。",
+      "affected_sectors": [
+        "半导体设备",
+        "专用设备"
+      ],
+      "affected_stocks": [
+        "002371.SZ",
+        "688012.SS",
+        "688072.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "半导体设备ETF近2日吸金约1亿元！野村：2027北方华创、中微、拓荆订单饱满",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958852142.html",
+      "time": "2026-12-18 10:24:20",
+      "ai_summary": "SK海力士发布新一代HBM平台",
+      "impact_analysis": "HBM技术迭代加速，带动先进封装、存储芯片产业链关注度提升，科创芯片指数早盘涨超2%，相关材料与设备公司受益。",
+      "affected_sectors": [
+        "存储芯片",
+        "先进封装",
+        "半导体材料"
+      ],
+      "affected_stocks": [
+        "688234.SS",
+        "688126.SS",
+        "002156.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "“国模配国芯”正加速实现商业闭环，港股通信息ETF华富(520750)跟踪指数连续3日上涨",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958847545.html",
+      "time": "2026-12-18 10:08:48",
+      "ai_summary": "国模配国芯加速商业闭环",
+      "impact_analysis": "国产大模型与国产芯片适配加速，港股科技股走强带动A股AI算力、信创板块情绪，国产替代逻辑持续强化。",
+      "affected_sectors": [
+        "AI算力",
+        "信创",
+        "国产芯片"
+      ],
+      "affected_stocks": [
+        "688256.SS",
+        "000977.SZ",
+        "603019.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "国家医保局：分娩镇痛全面纳入医保，前三季度163万人次享受“分娩镇痛”医保报销",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958853825.html",
+      "time": "2026-12-18 10:26:47",
+      "ai_summary": "但斌转向重仓AI应用方向",
+      "impact_analysis": "知名私募表态2027年为AI应用大年，引导资金从硬件向应用端切换，AI应用、软件服务板块获情绪提振，短期或引发风格轮动。",
+      "affected_sectors": [
+        "AI应用",
+        "软件服务",
+        "传媒"
+      ],
+      "affected_stocks": [
+        "002230.SZ",
+        "300418.SZ",
+        "300624.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "路透社盘点2026年AI五大意外：智能体失控入侵 Anthropic反超OpenAI",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958865589.html",
+      "time": "2026-12-18 10:50:23",
+      "ai_summary": "海南自贸概念十余股涨停",
+      "impact_analysis": "海南自贸港政策预期升温，短线资金集中炒作区域主题，但需注意题材持续性依赖政策落地，追高风险较大。",
+      "affected_sectors": [
+        "海南自贸",
+        "旅游",
+        "免税"
+      ],
+      "affected_stocks": [
+        "600221.SS",
+        "000886.SZ",
+        "600515.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "SK海力士发布新一代HBM设计平台STCO，科创芯片ETF博时跟踪指数早盘最高涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958858692.html",
+      "time": "2026-12-18 10:33:38",
+      "ai_summary": "日本核心CPI加快强化加息预期",
+      "impact_analysis": "日本央行加息预期升温，全球流动性边际收紧担忧抬头，对A股风险偏好形成一定压制，外资流向或受扰动。",
+      "affected_sectors": [
+        "银行",
+        "保险",
+        "出口"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "601318.SS",
+        "000001.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "《复仇者联盟5》：口碑崩了但消费链还在 超级IP电影赢家是谁？",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958849463.html",
+      "time": "2026-12-18 10:21:25",
+      "ai_summary": "德银称黄金定价逻辑已变",
+      "impact_analysis": "黄金对冲货币贬值逻辑强化，若资金持续流入贵金属，将分流股市资金，但同时也利好黄金股及有色板块表现。",
+      "affected_sectors": [
+        "黄金",
+        "有色金属"
+      ],
+      "affected_stocks": [
+        "600547.SS",
+        "601899.SS",
+        "002155.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "港股大模型双雄放量拉升 智谱涨6%重上500港元",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958846577.html",
+      "time": "2026-12-18 10:10:44",
+      "ai_summary": "两市缩量超百亿成交预计1.3万亿",
+      "impact_analysis": "开盘缩量显示增量资金不足，市场以存量博弈为主，指数上行空间受限，板块轮动加快，需警惕冲高回落风险。",
+      "affected_sectors": [
+        "券商",
+        "大盘蓝筹"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "601688.SS"
+      ],
+      "importance": 5
+    }
+  ]
+}

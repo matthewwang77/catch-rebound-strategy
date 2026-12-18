@@ -1,191 +1,193 @@
 {
-  "date": "20261217",
-  "market_summary": "今日消息面多空交织，国内商品期货大面积涨停凸显能源化工品强势，中美经贸磋商延期释放缓和信号，但美国拟禁中国汽车及芯片合作不确定性仍存；A股缩量震荡，消费电子领涨，外资对消费股配置偏低但关注龙头。",
-  "sentiment_impact": "中性",
+  "date": "20261218",
+  "market_summary": "今日消息面整体偏暖，半导体产业链在台积电扩产、费城半导体指数重返牛市等利好刺激下领涨，但创业板指冲高回落显示市场分歧仍存，成交缩量显示资金追高意愿有限。",
+  "sentiment_impact": "偏多",
   "news": [
     {
-      "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+      "title": "量化巨头Two Sigma创始人酝酿股权出售，寻求远超200亿美元公司估值",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957894481.html",
-      "time": "2026-12-17 15:16:01",
-      "ai_summary": "中美经贸磋商联合安排进一步延期",
-      "impact_analysis": "关税休战延期降低贸易摩擦不确定性，稳定出口链预期，利好机电、纺织等对美出口板块，但具体细节待明确。",
+      "url": "https://finance.eastmoney.com/a/202612183958862327.html",
+      "time": "2026-12-18 10:37:51",
+      "ai_summary": "台积电再投1600亿建先进晶圆厂",
+      "impact_analysis": "台积电巨额资本开支强化全球半导体设备需求预期，直接利好A股半导体设备及材料板块，带动相关ETF资金流入，提升板块估值中枢。",
       "affected_sectors": [
-        "机电产品",
-        "纺织服装",
-        "航运港口"
+        "半导体设备",
+        "半导体材料",
+        "晶圆制造"
       ],
       "affected_stocks": [
-        "000333.SZ",
-        "002832.SZ",
-        "601919.SS"
+        "002371.SZ",
+        "688012.SS",
+        "688072.SS"
       ],
       "importance": 9
     },
     {
-      "title": "国内商品期货收盘 主力合约大面积飘红",
+      "title": "华尔街科技老将清仓英伟达",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957884339.html",
-      "time": "2026-12-17 15:00:04",
-      "ai_summary": "国内商品期货主力合约大面积涨停",
-      "impact_analysis": "能源化工品集体涨停反映供给紧张与成本推动，将强化A股石化、化纤板块盈利改善预期，但需警惕下游成本压力及通胀传导。",
-      "affected_sectors": [
-        "石油石化",
-        "基础化工",
-        "化纤"
-      ],
-      "affected_stocks": [
-        "600028.SS",
-        "000301.SZ",
-        "600346.SS"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957905695.html",
-      "time": "2026-12-17 15:34:23",
-      "ai_summary": "美参议院法案拟禁中国汽车输美至2042年",
-      "impact_analysis": "法案若落地将长期封锁中国汽车进入美国市场，压制整车及零部件出口预期，但中方回应强硬，短期情绪偏空。",
-      "affected_sectors": [
-        "汽车整车",
-        "汽车零部件"
-      ],
-      "affected_stocks": [
-        "002594.SZ",
-        "601633.SS",
-        "600104.SS"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "国家移民管理局推出6项措施支持海南自贸港 新增20国免签入境海南",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957884674.html",
-      "time": "2026-12-17 15:01:36",
-      "ai_summary": "海南自贸港新增20国免签入境",
-      "impact_analysis": "免签范围扩大直接利好海南旅游、免税及航空客流，政策持续加码自贸港建设，提振相关板块情绪。",
-      "affected_sectors": [
-        "旅游酒店",
-        "免税",
-        "航空机场"
-      ],
-      "affected_stocks": [
-        "601888.SS",
-        "600029.SS",
-        "000796.SZ"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "中美G20期间商定推进的芯片合作细节有哪些？外交部回应",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957903683.html",
-      "time": "2026-12-17 15:30:17",
-      "ai_summary": "外交部回应中美芯片合作细节",
-      "impact_analysis": "芯片合作细节未明，美方态度仍存变数，半导体板块短期受情绪扰动，国产替代逻辑强化。",
+      "url": "https://finance.eastmoney.com/a/202612183958856648.html",
+      "time": "2026-12-18 10:45:09",
+      "ai_summary": "费城半导体指数重返技术性牛市",
+      "impact_analysis": "美股芯片股自低点反弹超20%，提振全球半导体风险偏好，A股半导体板块情绪受催化，设备与设计方向领涨，短期有望延续强势。",
       "affected_sectors": [
         "半导体",
-        "芯片设计"
+        "芯片设计",
+        "半导体设备"
       ],
       "affected_stocks": [
         "688981.SS",
+        "603986.SS",
+        "002049.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "中信金石等在青岛成立睿脑股权投资合伙企业，出资额2.02亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958854190.html",
+      "time": "2026-12-18 10:26:47",
+      "ai_summary": "野村称2027年半导体设备订单饱满",
+      "impact_analysis": "外资机构明确看多设备龙头订单能见度，叠加ETF连续吸金，强化市场对半导体设备高景气延续的预期，龙头股获资金集中关注。",
+      "affected_sectors": [
+        "半导体设备",
+        "专用设备"
+      ],
+      "affected_stocks": [
         "002371.SZ",
-        "603501.SS"
+        "688012.SS",
+        "688072.SS"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "半导体设备ETF近2日吸金约1亿元！野村：2027北方华创、中微、拓荆订单饱满",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958852142.html",
+      "time": "2026-12-18 10:24:20",
+      "ai_summary": "SK海力士发布新一代HBM平台",
+      "impact_analysis": "HBM技术迭代加速，带动先进封装、存储芯片产业链关注度提升，科创芯片指数早盘涨超2%，相关材料与设备公司受益。",
+      "affected_sectors": [
+        "存储芯片",
+        "先进封装",
+        "半导体材料"
+      ],
+      "affected_stocks": [
+        "688234.SS",
+        "688126.SS",
+        "002156.SZ"
       ],
       "importance": 7
     },
     {
-      "title": "芯片业明年大考？华尔街老将：AI热潮恐重蹈互联网泡沫覆辙！",
+      "title": "“国模配国芯”正加速实现商业闭环，港股通信息ETF华富(520750)跟踪指数连续3日上涨",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957905056.html",
-      "time": "2026-12-17 15:39:07",
-      "ai_summary": "华尔街警告AI热潮或重蹈互联网泡沫",
-      "impact_analysis": "海外AI泡沫论调升温，可能压制A股算力、AI应用等高位板块风险偏好，引发获利回吐。",
+      "url": "https://finance.eastmoney.com/a/202612183958847545.html",
+      "time": "2026-12-18 10:08:48",
+      "ai_summary": "国模配国芯加速商业闭环",
+      "impact_analysis": "国产大模型与国产芯片适配加速，港股科技股走强带动A股AI算力、信创板块情绪，国产替代逻辑持续强化。",
       "affected_sectors": [
-        "人工智能",
-        "算力租赁",
-        "通信设备"
+        "AI算力",
+        "信创",
+        "国产芯片"
       ],
       "affected_stocks": [
+        "688256.SS",
         "000977.SZ",
-        "300308.SZ",
         "603019.SS"
       ],
       "importance": 7
     },
     {
-      "title": "中东冲突逆转全球煤炭需求下降趋势，IEA预计今年消费量将创历史新高",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfs0955531.shtml",
-      "time": "2026-12-17 15:09",
-      "ai_summary": "IEA预计全球煤炭需求创历史新高",
-      "impact_analysis": "煤炭需求预期提升叠加中东冲突扰动能源供给，利好煤炭开采及煤化工板块盈利预期。",
-      "affected_sectors": [
-        "煤炭",
-        "煤化工"
-      ],
-      "affected_stocks": [
-        "601088.SS",
-        "600188.SS",
-        "600348.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "摩根大通：欧美投资者对中国消费股配置仍明显偏低 聚焦茅台、美的及瑞幸等",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-17/doc-inkemqfz3736434.shtml",
-      "time": "2026-12-17 15:09",
-      "ai_summary": "摩根大通称外资对中国消费股配置偏低",
-      "impact_analysis": "外资低配消费股暗示潜在回流空间，龙头如茅台、美的受关注，但终端需求疲弱制约反弹高度。",
-      "affected_sectors": [
-        "食品饮料",
-        "家用电器"
-      ],
-      "affected_stocks": [
-        "600519.SS",
-        "000333.SZ",
-        "600690.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "ETF两市成交额4263.40亿 较上一交易日减少364.21亿",
+      "title": "国家医保局：分娩镇痛全面纳入医保，前三季度163万人次享受“分娩镇痛”医保报销",
       "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957886531.html",
-      "time": "2026-12-17 15:02:39",
-      "ai_summary": "ETF两市成交额减少364亿",
-      "impact_analysis": "股票型ETF成交缩量显示资金观望情绪升温，但债券ETF增加反映避险需求，市场短期震荡格局延续。",
+      "url": "https://finance.eastmoney.com/a/202612183958853825.html",
+      "time": "2026-12-18 10:26:47",
+      "ai_summary": "但斌转向重仓AI应用方向",
+      "impact_analysis": "知名私募表态2027年为AI应用大年，引导资金从硬件向应用端切换，AI应用、软件服务板块获情绪提振，短期或引发风格轮动。",
+      "affected_sectors": [
+        "AI应用",
+        "软件服务",
+        "传媒"
+      ],
+      "affected_stocks": [
+        "002230.SZ",
+        "300418.SZ",
+        "300624.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "路透社盘点2026年AI五大意外：智能体失控入侵 Anthropic反超OpenAI",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958865589.html",
+      "time": "2026-12-18 10:50:23",
+      "ai_summary": "海南自贸概念十余股涨停",
+      "impact_analysis": "海南自贸港政策预期升温，短线资金集中炒作区域主题，但需注意题材持续性依赖政策落地，追高风险较大。",
+      "affected_sectors": [
+        "海南自贸",
+        "旅游",
+        "免税"
+      ],
+      "affected_stocks": [
+        "600221.SS",
+        "000886.SZ",
+        "600515.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "SK海力士发布新一代HBM设计平台STCO，科创芯片ETF博时跟踪指数早盘最高涨超2%",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958858692.html",
+      "time": "2026-12-18 10:33:38",
+      "ai_summary": "日本核心CPI加快强化加息预期",
+      "impact_analysis": "日本央行加息预期升温，全球流动性边际收紧担忧抬头，对A股风险偏好形成一定压制，外资流向或受扰动。",
+      "affected_sectors": [
+        "银行",
+        "保险",
+        "出口"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "601318.SS",
+        "000001.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "《复仇者联盟5》：口碑崩了但消费链还在 超级IP电影赢家是谁？",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958849463.html",
+      "time": "2026-12-18 10:21:25",
+      "ai_summary": "德银称黄金定价逻辑已变",
+      "impact_analysis": "黄金对冲货币贬值逻辑强化，若资金持续流入贵金属，将分流股市资金，但同时也利好黄金股及有色板块表现。",
+      "affected_sectors": [
+        "黄金",
+        "有色金属"
+      ],
+      "affected_stocks": [
+        "600547.SS",
+        "601899.SS",
+        "002155.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "港股大模型双雄放量拉升 智谱涨6%重上500港元",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612183958846577.html",
+      "time": "2026-12-18 10:10:44",
+      "ai_summary": "两市缩量超百亿成交预计1.3万亿",
+      "impact_analysis": "开盘缩量显示增量资金不足，市场以存量博弈为主，指数上行空间受限，板块轮动加快，需警惕冲高回落风险。",
       "affected_sectors": [
         "券商",
-        "宽基ETF"
+        "大盘蓝筹"
       ],
       "affected_stocks": [
         "600030.SS",
-        "510300.SS"
+        "601688.SS"
       ],
-      "importance": 6
-    },
-    {
-      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
-      "time": "2026-12-17 15:00:23",
-      "ai_summary": "A股三大指数涨跌不一成交不足1.4万亿",
-      "impact_analysis": "缩量分化显示市场追高意愿不足，消费电子领涨但持续性存疑，短期指数或维持震荡整理。",
-      "affected_sectors": [
-        "消费电子",
-        "通信设备",
-        "贵金属"
-      ],
-      "affected_stocks": [
-        "002475.SZ",
-        "000063.SZ",
-        "600547.SS"
-      ],
-      "importance": 6
+      "importance": 5
     }
   ]
 }
