@@ -1,0 +1,40 @@
+{
+  "scan_time": "2026-12-21 12:27",
+  "scan_date": "20261221",
+  "data_date": "2026-12-18",
+  "market": {
+    "上证": {
+      "price": 3619.74,
+      "pct": 0.1
+    },
+    "深证": {
+      "price": 10722.55,
+      "pct": -0.84
+    },
+    "创业板": {
+      "price": 2338.39,
+      "pct": -1.19
+    }
+  },
+  "regime": {
+    "status": "neutral",
+    "label": "3档: 启动期 — 谨慎入场",
+    "avg_trend": 0.49,
+    "recommended_mode": "strict"
+  },
+  "modes": {
+    "strict": {
+      "count": 1,
+      "candidates": [
+        {
+          "code": "002815.SZ",
+          "price": 16.48,
+          "signal_date": "20261217",
+          "pullback_pct": 13.0,
+          "limit_days": 3,
+          "entity_ratio": 100.0
+        }
+      ]
+    }
+  }
+}
