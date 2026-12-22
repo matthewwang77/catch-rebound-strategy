@@ -1,188 +1,177 @@
 {
-  "date": "20261218",
-  "market_summary": "今日消息面多空交织，中央农村工作会议聚焦粮食安全与科技赋能，零售业创新提升工程首次写入中央经济工作会议，政策面利好消费与农业；但主力资金大幅流出华为产业链，日本央行鹰派表态加剧全球流动性收紧担忧，ETF成交额减少，市场情绪偏谨慎。",
-  "sentiment_impact": "中性",
+  "date": "20261222",
+  "market_summary": "今日消息面整体偏空，美国芯片出口管制法案引发全球AI硬件股大跌，纳指期货跌1.5%，对A股科技板块形成直接压制；同时香港券商系统遭黑客入侵事件发酵，金融安全担忧升温；国内方面，银行理财规模缩水、多家金融机构受罚，监管趋严态势延续。",
+  "sentiment_impact": "偏空",
   "news": [
     {
-      "title": "中信证券：关注零售板块基本面触底回升及估值修复",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958953977.html",
-      "time": "2026-12-18 14:19:00",
-      "ai_summary": "中央农村工作会议聚焦粮食保供与科技赋能",
-      "impact_analysis": "会议明确粮食稳产保供、种业振兴和农机研发应用，强化农业科技支撑，利好种业、农机、粮食种植等板块，农业头部企业有望受益于政策催化。",
+      "title": "阿波罗基金将收购美国领先独立电力生产商 Silicon Ranch 的战略少数股权",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkpi7154662.shtml",
+      "time": "2026-12-22 21:17",
+      "ai_summary": "美国众议院通过芯片出口管制法案",
+      "impact_analysis": "美国芯片出口管制升级直接冲击全球AI产业链，A股半导体、算力、AI应用板块短期承压，国产替代逻辑或强化，但市场风险偏好下降。",
       "affected_sectors": [
-        "农业种植",
-        "种业",
-        "农机"
-      ],
-      "affected_stocks": [
-        "000998.SZ",
-        "002041.SZ",
-        "601952.SS"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "山东：支持“人工智能+磁悬浮”融合发展",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958966754.html",
-      "time": "2026-12-18 14:45:00",
-      "ai_summary": "主力资金净流出华为产业链超116亿",
-      "impact_analysis": "华为产业链单日净流出超116亿元，东山精密、新易盛等遭大幅卖出，反映资金从科技硬件板块撤离，短期压制华为概念、5G、机器人等板块情绪。",
-      "affected_sectors": [
-        "华为产业链",
-        "5G",
-        "机器人"
-      ],
-      "affected_stocks": [
-        "002384.SZ",
-        "300502.SZ",
-        "300308.SZ"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "《自然》展望2027：从AI破解难题到个性化疫苗",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958976097.html",
-      "time": "2026-12-18 14:53:00",
-      "ai_summary": "日本央行释放鹰派信号将继续加息",
-      "impact_analysis": "日本央行行长明确将继续提高政策利率，全球流动性收紧预期升温，可能引发外资流出新兴市场，对A股风险偏好形成压制，尤其影响外资重仓板块。",
-      "affected_sectors": [
-        "大盘整体",
-        "外资重仓"
-      ],
-      "affected_stocks": [
-        "600519.SS",
-        "000858.SZ",
-        "300750.SZ"
-      ],
-      "importance": 8
-    },
-    {
-      "title": "山东：鼓励银行机构强化磁悬浮节能装备产业信贷支持",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958966652.html",
-      "time": "2026-12-18 14:45:00",
-      "ai_summary": "零售业创新提升工程首入中央经济工作会议",
-      "impact_analysis": "中信证券研报指出零售业获政策高度重视，消费税征收后移下划地方有望改善消费环境，利好零售业态基本面触底回升，关注估值修复机会。",
-      "affected_sectors": [
-        "商贸零售",
-        "消费"
-      ],
-      "affected_stocks": [
-        "601933.SS",
-        "002419.SZ",
-        "600827.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "年末银行理财有点“卖不动” 新发产品募集频频折戟",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958950135.html",
-      "time": "2026-12-18 14:12:53",
-      "ai_summary": "宽基ETF尾盘放量沪深300ETF成交超40亿",
-      "impact_analysis": "尾盘宽基ETF显著放量，沪深300ETF华泰柏瑞15分钟成交超40亿，显示机构资金逆势布局，有望对大盘指数形成托底支撑，缓解市场下行压力。",
-      "affected_sectors": [
-        "大盘蓝筹",
-        "ETF"
-      ],
-      "affected_stocks": [
-        "510300.SS",
-        "588080.SS",
-        "510050.SS"
-      ],
-      "importance": 7
-    },
-    {
-      "title": "中国信通院在国际人工智能开放创新会议期间举办“脑机接口技术向善与标准合作”专题会议",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958962625.html",
-      "time": "2026-12-18 14:35:00",
-      "ai_summary": "SCFI运价指数上涨97.28点",
-      "impact_analysis": "上海出口集装箱运价指数报3812.91点，环比上涨97.28点，显示出口航运需求回暖，利好航运港口板块，但CCFI微跌显示分化，关注集运龙头。",
-      "affected_sectors": [
-        "航运港口",
-        "物流"
-      ],
-      "affected_stocks": [
-        "601919.SS",
-        "600018.SS",
-        "601866.SS"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "主力资金监控：华为产业链板块净流出超116亿",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958955152.html",
-      "time": "2026-12-18 14:23:57",
-      "ai_summary": "年末银行理财募集失败规模回落",
-      "impact_analysis": "债市调整拖累理财净值回撤，11月理财规模下降约1万亿，新发产品募集频频折戟，反映居民风险偏好下降，可能促使资金流向存款或低风险资产，对股市增量资金形成制约。",
-      "affected_sectors": [
-        "银行",
-        "金融"
-      ],
-      "affected_stocks": [
-        "601398.SS",
-        "600036.SS",
-        "601166.SS"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "中国有色金属工业协会锂业分会：11月碳酸锂价格延续跌势但跌幅明显收窄",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958959527.html",
-      "time": "2026-12-18 14:28:00",
-      "ai_summary": "红利资产受热捧红利基金规模增超12%",
-      "impact_analysis": "年末资金追逐确定性，红利基金规模同比增长超12%，红利低波指数上涨，显示市场避险情绪升温，利好高股息板块如公用事业、煤炭、银行等。",
-      "affected_sectors": [
-        "红利低波",
-        "公用事业",
-        "煤炭"
-      ],
-      "affected_stocks": [
-        "600900.SS",
-        "601088.SS",
-        "600028.SS"
-      ],
-      "importance": 6
-    },
-    {
-      "title": "智平方智能机器人AlphaBot O1在杭州站到达层“上岗”",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958978261.html",
-      "time": "2026-12-18 15:02:00",
-      "ai_summary": "王毅将出席世界人工智能合作组织理事会",
-      "impact_analysis": "外交部长王毅出席世界人工智能合作组织理事会全体会议，彰显中国在全球AI治理中的积极参与，利好人工智能板块情绪，尤其AI应用与算力方向。",
-      "affected_sectors": [
+        "半导体",
         "人工智能",
         "算力"
       ],
       "affected_stocks": [
-        "002230.SZ",
-        "300474.SZ",
-        "688256.SS"
+        "688981.SS",
+        "002371.SZ",
+        "300308.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "南卫股份：实控人李平被检察机关批准逮捕",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezkpv4991665.shtml",
+      "time": "2026-12-22 21:12",
+      "ai_summary": "美股AI硬件股集体大跌",
+      "impact_analysis": "英伟达等美股AI硬件股大跌5%以上，情绪传导至A股，光模块、服务器、PCB等算力硬件板块面临调整压力，短期资金避险情绪升温。",
+      "affected_sectors": [
+        "光模块",
+        "服务器",
+        "PCB"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "000977.SZ",
+        "002463.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "9连跌停！股票跌破1元，现在市值也跌破5亿元，*ST发展又添退市风险",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkezkpi7145918.shtml",
+      "time": "2026-12-22 21:02",
+      "ai_summary": "香港多家券商系统遭黑客入侵",
+      "impact_analysis": "香港券商系统被入侵引发金融安全担忧，A股券商板块或受情绪拖累，但网络安全板块受益于安全需求提升，整体影响中性偏空。",
+      "affected_sectors": [
+        "券商",
+        "网络安全"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "300454.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "今夜，集体下跌！一则消息，“空袭”美股！阿斯麦，紧急喊话",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkezkps0932308.shtml",
+      "time": "2026-12-22 21:12",
+      "ai_summary": "银行理财规模逼近34万亿但存续降幅收窄",
+      "impact_analysis": "理财规模缩水反映信用债调整下资金流出，跨年回流配置思路生变，可能影响债市和股市资金面，短期流动性预期偏紧。",
+      "affected_sectors": [
+        "银行",
+        "债券",
+        "非银金融"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600036.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "多家券商系统遭入侵，香港证监会连发三函拉响警报",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/quanshang/2026-12-22/doc-inkezkps1869695.shtml",
+      "time": "2026-12-22 21:26",
+      "ai_summary": "巴克莱调查：AI资本开支2028年见顶",
+      "impact_analysis": "调查显示多数投资者认为AI投资热潮将于2028年见顶，削弱长期AI叙事信心，对A股AI算力、芯片等高位板块形成估值压制。",
+      "affected_sectors": [
+        "人工智能",
+        "半导体",
+        "算力"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "300308.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "盘前：纳指期货跌1.50% 芯片股大跌",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0946776.shtml",
+      "time": "2026-12-22 21:30",
+      "ai_summary": "三星博通启动PLP面板级封装量产",
+      "impact_analysis": "先进封装技术落地利好封装设备及材料需求，A股先进封装、半导体设备板块或受催化，但受海外芯片股大跌情绪对冲。",
+      "affected_sectors": [
+        "先进封装",
+        "半导体设备"
+      ],
+      "affected_stocks": [
+        "002371.SZ",
+        "688012.SS"
       ],
       "importance": 6
     },
     {
-      "title": "国内商品期货收盘 主力合约多数上涨",
-      "source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612183958975994.html",
-      "time": "2026-12-18 15:00:02",
-      "ai_summary": "碳酸锂价格跌势收窄但供需仍弱",
-      "impact_analysis": "11月碳酸锂价格延续跌势但跌幅收窄，供给端复产预期升温、需求端排产转弱，锂价低位承压，对锂矿板块形成压制，但跌幅收窄或缓解恐慌情绪。",
+      "title": "风投押注：将有更多初创企业跻身万亿美元市值",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7043860.shtml",
+      "time": "2026-12-22 21:50",
+      "ai_summary": "年末严监管加码，两家城商行领百万罚单",
+      "impact_analysis": "银行接连领罚单反映金融监管趋严，中小银行合规风险上升，银行板块估值承压，但整体影响有限，偏结构性。",
       "affected_sectors": [
-        "锂矿",
-        "新能源"
+        "银行"
       ],
       "affected_stocks": [
-        "002466.SZ",
-        "002460.SZ",
-        "600499.SS"
+        "601009.SS",
+        "601916.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "海南银行三亚分行被罚10.25万元：违反反假货币业务管理规定等",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-22/doc-inkezkpv5006329.shtml",
+      "time": "2026-12-22 21:45",
+      "ai_summary": "反洗钱违规，三家险企合计被罚200万",
+      "impact_analysis": "险企因反洗钱违规被罚，监管高压延续，保险板块合规成本上升，短期情绪偏空，但罚款金额较小，实质影响有限。",
+      "affected_sectors": [
+        "保险"
+      ],
+      "affected_stocks": [
+        "601318.SS",
+        "601628.SS"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "工商银行三家分行合计被罚35万元：违反国库业务管理规定",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-22/doc-inkezkpv5003432.shtml",
+      "time": "2026-12-22 21:40",
+      "ai_summary": "两家A股公司筹划控制权变更停牌",
+      "impact_analysis": "蓝帆医疗等筹划控制权变更停牌，引发市场对壳资源及重组预期关注，但个股事件对大盘影响有限，偏主题炒作。",
+      "affected_sectors": [
+        "医疗器械",
+        "重组概念"
+      ],
+      "affected_stocks": [
+        "002382.SZ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "筹划控制权变更，两家A股公司明起停牌",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezqvq1751736.shtml",
+      "time": "2026-12-22 21:46",
+      "ai_summary": "*ST发展9连跌停，面临退市风险",
+      "impact_analysis": "ST股连续跌停跌破1元，退市风险警示强化，壳资源价值进一步缩水，绩差股、ST板块情绪承压，市场优胜劣汰加速。",
+      "affected_sectors": [
+        "ST板块",
+        "壳资源"
+      ],
+      "affected_stocks": [
+        "000838.SZ"
       ],
       "importance": 5
     }

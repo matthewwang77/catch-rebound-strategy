@@ -4639,6 +4639,29 @@
       "why_wrong": null,
       "missed_signal": null,
       "lesson": null
+    },
+    {
+      "date": "20261222",
+      "signal_date": "20261217",
+      "mode": "strict",
+      "entry_price": 16.48,
+      "pullback_pct": 13.0,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量仅为涨停日36%，缩量充分；OBV上升，资金温和流入，量价背离偏正面。\n- 价：站稳MA5/MA10（16.11/16.10），MA20=15.79为关键支撑，上方压力18.14布林上轨。\n- 形：3连板后13日回调13%，缩量回踩均线粘合，属标准连板回调形态。\n- 时：回调13天，处窗口末端；但大盘低迷、消息面偏空，窗口质量打折。\n- 仓位建议：1成仓（低迷期2档）\n- 反弹概率：中（30-60%）\n- 最终结论：【观望】",
+      "sentiment": "低迷期2档",
+      "position": "1成仓",
+      "opinion": "【观望】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
     }
   ]
 }

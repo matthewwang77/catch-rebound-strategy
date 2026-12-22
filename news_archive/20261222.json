@@ -1,0 +1,179 @@
+{
+  "date": "20261222",
+  "market_summary": "今日消息面整体偏空，美国芯片出口管制法案引发全球AI硬件股大跌，纳指期货跌1.5%，对A股科技板块形成直接压制；同时香港券商系统遭黑客入侵事件发酵，金融安全担忧升温；国内方面，银行理财规模缩水、多家金融机构受罚，监管趋严态势延续。",
+  "sentiment_impact": "偏空",
+  "news": [
+    {
+      "title": "阿波罗基金将收购美国领先独立电力生产商 Silicon Ranch 的战略少数股权",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkpi7154662.shtml",
+      "time": "2026-12-22 21:17",
+      "ai_summary": "美国众议院通过芯片出口管制法案",
+      "impact_analysis": "美国芯片出口管制升级直接冲击全球AI产业链，A股半导体、算力、AI应用板块短期承压，国产替代逻辑或强化，但市场风险偏好下降。",
+      "affected_sectors": [
+        "半导体",
+        "人工智能",
+        "算力"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "002371.SZ",
+        "300308.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "南卫股份：实控人李平被检察机关批准逮捕",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezkpv4991665.shtml",
+      "time": "2026-12-22 21:12",
+      "ai_summary": "美股AI硬件股集体大跌",
+      "impact_analysis": "英伟达等美股AI硬件股大跌5%以上，情绪传导至A股，光模块、服务器、PCB等算力硬件板块面临调整压力，短期资金避险情绪升温。",
+      "affected_sectors": [
+        "光模块",
+        "服务器",
+        "PCB"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "000977.SZ",
+        "002463.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "9连跌停！股票跌破1元，现在市值也跌破5亿元，*ST发展又添退市风险",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkezkpi7145918.shtml",
+      "time": "2026-12-22 21:02",
+      "ai_summary": "香港多家券商系统遭黑客入侵",
+      "impact_analysis": "香港券商系统被入侵引发金融安全担忧，A股券商板块或受情绪拖累，但网络安全板块受益于安全需求提升，整体影响中性偏空。",
+      "affected_sectors": [
+        "券商",
+        "网络安全"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "300454.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "今夜，集体下跌！一则消息，“空袭”美股！阿斯麦，紧急喊话",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-22/doc-inkezkps0932308.shtml",
+      "time": "2026-12-22 21:12",
+      "ai_summary": "银行理财规模逼近34万亿但存续降幅收窄",
+      "impact_analysis": "理财规模缩水反映信用债调整下资金流出，跨年回流配置思路生变，可能影响债市和股市资金面，短期流动性预期偏紧。",
+      "affected_sectors": [
+        "银行",
+        "债券",
+        "非银金融"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600036.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "多家券商系统遭入侵，香港证监会连发三函拉响警报",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/quanshang/2026-12-22/doc-inkezkps1869695.shtml",
+      "time": "2026-12-22 21:26",
+      "ai_summary": "巴克莱调查：AI资本开支2028年见顶",
+      "impact_analysis": "调查显示多数投资者认为AI投资热潮将于2028年见顶，削弱长期AI叙事信心，对A股AI算力、芯片等高位板块形成估值压制。",
+      "affected_sectors": [
+        "人工智能",
+        "半导体",
+        "算力"
+      ],
+      "affected_stocks": [
+        "688981.SS",
+        "300308.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "盘前：纳指期货跌1.50% 芯片股大跌",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0946776.shtml",
+      "time": "2026-12-22 21:30",
+      "ai_summary": "三星博通启动PLP面板级封装量产",
+      "impact_analysis": "先进封装技术落地利好封装设备及材料需求，A股先进封装、半导体设备板块或受催化，但受海外芯片股大跌情绪对冲。",
+      "affected_sectors": [
+        "先进封装",
+        "半导体设备"
+      ],
+      "affected_stocks": [
+        "002371.SZ",
+        "688012.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "风投押注：将有更多初创企业跻身万亿美元市值",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7043860.shtml",
+      "time": "2026-12-22 21:50",
+      "ai_summary": "年末严监管加码，两家城商行领百万罚单",
+      "impact_analysis": "银行接连领罚单反映金融监管趋严，中小银行合规风险上升，银行板块估值承压，但整体影响有限，偏结构性。",
+      "affected_sectors": [
+        "银行"
+      ],
+      "affected_stocks": [
+        "601009.SS",
+        "601916.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "海南银行三亚分行被罚10.25万元：违反反假货币业务管理规定等",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-22/doc-inkezkpv5006329.shtml",
+      "time": "2026-12-22 21:45",
+      "ai_summary": "反洗钱违规，三家险企合计被罚200万",
+      "impact_analysis": "险企因反洗钱违规被罚，监管高压延续，保险板块合规成本上升，短期情绪偏空，但罚款金额较小，实质影响有限。",
+      "affected_sectors": [
+        "保险"
+      ],
+      "affected_stocks": [
+        "601318.SS",
+        "601628.SS"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "工商银行三家分行合计被罚35万元：违反国库业务管理规定",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-22/doc-inkezkpv5003432.shtml",
+      "time": "2026-12-22 21:40",
+      "ai_summary": "两家A股公司筹划控制权变更停牌",
+      "impact_analysis": "蓝帆医疗等筹划控制权变更停牌，引发市场对壳资源及重组预期关注，但个股事件对大盘影响有限，偏主题炒作。",
+      "affected_sectors": [
+        "医疗器械",
+        "重组概念"
+      ],
+      "affected_stocks": [
+        "002382.SZ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "筹划控制权变更，两家A股公司明起停牌",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezqvq1751736.shtml",
+      "time": "2026-12-22 21:46",
+      "ai_summary": "*ST发展9连跌停，面临退市风险",
+      "impact_analysis": "ST股连续跌停跌破1元，退市风险警示强化，壳资源价值进一步缩水，绩差股、ST板块情绪承压，市场优胜劣汰加速。",
+      "affected_sectors": [
+        "ST板块",
+        "壳资源"
+      ],
+      "affected_stocks": [
+        "000838.SZ"
+      ],
+      "importance": 5
+    }
+  ]
+}
