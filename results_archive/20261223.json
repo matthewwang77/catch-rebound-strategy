@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-23 14:45",
+  "scan_time": "2026-12-23 15:31",
   "scan_date": "20261223",
   "data_date": "2026-12-22",
   "market": {
@@ -24,11 +24,11 @@
   },
   "modes": {
     "bear": {
-      "count": 5,
+      "count": 4,
       "candidates": [
         {
           "code": "603186.SS",
-          "price": 117.82,
+          "price": 117.22,
           "signal_date": "20261221",
           "pullback_pct": 9.4,
           "limit_days": 3,
@@ -36,23 +36,15 @@
         },
         {
           "code": "000716.SZ",
-          "price": 5.79,
+          "price": 5.93,
           "signal_date": "20261221",
           "pullback_pct": 10.2,
           "limit_days": 3,
           "entity_ratio": 100.0
         },
         {
-          "code": "003007.SZ",
-          "price": 33.35,
-          "signal_date": "20261204",
-          "pullback_pct": 5.0,
-          "limit_days": 3,
-          "entity_ratio": 100.0
-        },
-        {
           "code": "002565.SZ",
-          "price": 9.39,
+          "price": 9.5,
           "signal_date": "20261218",
           "pullback_pct": 8.7,
           "limit_days": 3,
