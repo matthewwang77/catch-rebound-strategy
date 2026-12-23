@@ -1,0 +1,181 @@
+{
+  "date": "20261223",
+  "market_summary": "今日消息面多空交织，海外AI硬件通缩担忧与美国芯片管制升级压制算力硬件股，创业板指跌超2%；但南向资金持续流入、世行上调中国经济预期、银行股逆势走强，市场呈现科技与红利双线分化格局。",
+  "sentiment_impact": "中性",
+  "news": [
+    {
+      "title": "中国互联网金融协会发布《金融大模型应用风险治理指南》《金融数据中台建设指南》两项团体标准",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962205973.html",
+      "time": "2026-12-23 13:18:00",
+      "ai_summary": "美国芯片管制升级冲击设备商",
+      "impact_analysis": "美国出口管制收紧直接打击半导体设备制造商在华业务，加剧市场对国产替代的迫切预期，短期利空半导体设备板块，但中长期强化自主可控逻辑。",
+      "affected_sectors": [
+        "半导体设备",
+        "芯片设计"
+      ],
+      "affected_stocks": [
+        "688012.SS",
+        "002371.SZ"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "中际旭创H股盘中跌超5% 海外管制与AI硬件通缩担忧引发调整",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962189774.html",
+      "time": "2026-12-23 12:52:46",
+      "ai_summary": "AI硬件通缩担忧致光模块调整",
+      "impact_analysis": "OpenAI新模型绕开英伟达软件护城河引发硬件通缩担忧，叠加光模块砍单传闻，CPO、光模块板块承压，创业板指受拖累跌超2%，短期情绪偏空。",
+      "affected_sectors": [
+        "光模块",
+        "CPO",
+        "算力硬件"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "300502.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962231718.html",
+      "time": "2026-12-23 14:02:53",
+      "ai_summary": "南向资金净流入超300亿",
+      "impact_analysis": "12月南向资金持续加仓港股互联网，腾讯、阿里等平台股集体走强，中概互联ETF放量反弹，资金切换至AI应用端，对A股互联网及AI应用板块形成映射利好。",
+      "affected_sectors": [
+        "互联网",
+        "AI应用",
+        "港股通"
+      ],
+      "affected_stocks": [
+        "00700.HK",
+        "09988.HK"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "对冲基金Indus Capital逢低加仓日本半导体",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962227844.html",
+      "time": "2026-12-23 13:49:40",
+      "ai_summary": "央行香港发行600亿央票",
+      "impact_analysis": "央行通过香港发行央票收紧离岸人民币流动性，中标利率偏低显示需求旺盛，有助于稳定汇率预期，对A股整体影响中性偏多，利好银行间流动性。",
+      "affected_sectors": [
+        "银行",
+        "金融"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600036.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962191274.html",
+      "time": "2026-12-23 13:04:07",
+      "ai_summary": "世行上调中国经济增速预期",
+      "impact_analysis": "世行上调2026年中国经济增速预期，提振市场信心，红利低波指数小幅上涨，机构强调科技+红利双线布局，跨年行情预期升温，利好银行、高股息板块。",
+      "affected_sectors": [
+        "银行",
+        "红利低波",
+        "高股息"
+      ],
+      "affected_stocks": [
+        "601166.SS",
+        "600000.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "资金切向应用！12月南向资金净流入超300亿，中概互联或呈现超跌反弹",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962210524.html",
+      "time": "2026-12-23 13:21:45",
+      "ai_summary": "商务部处罚稀土出口违规企业",
+      "impact_analysis": "商务部对信越、赣州三德违规出口金属镓处以巨额罚款，彰显出口管制执行力，强化稀土及小金属战略价值，利好合规稀土龙头，短期或刺激镓、稀土板块。",
+      "affected_sectors": [
+        "稀土",
+        "小金属",
+        "出口管制"
+      ],
+      "affected_stocks": [
+        "600111.SS",
+        "000831.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "世行上调2026年中国经济增速预期，红利低波100ETF博时跟踪指数小幅上涨，跨年行情机构强调科技+红利双线布局",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962211398.html",
+      "time": "2026-12-23 13:25:38",
+      "ai_summary": "股票ETF净流入超148亿元",
+      "impact_analysis": "12月22日股票ETF净流入超148亿元，沪深300、科创50等宽基ETF吸金，显示资金逆势布局，今日中证500ETF、科创50ETF继续放量，为市场提供流动性支撑。",
+      "affected_sectors": [
+        "宽基ETF",
+        "大盘蓝筹"
+      ],
+      "affected_stocks": [
+        "510300.SS",
+        "588000.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "央行在香港发行600亿元央票",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962235741.html",
+      "time": "2026-12-23 14:08:37",
+      "ai_summary": "银行股逆势上扬防御配置",
+      "impact_analysis": "低利率叠加防御需求，银行板块延续强势，中金预计2027年上市银行净利增速2%-3%，银行AH优选ETF涨近1%，成为市场调整中的避风港，利好银行板块。",
+      "affected_sectors": [
+        "银行",
+        "金融"
+      ],
+      "affected_stocks": [
+        "601398.SS",
+        "600036.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "调查显示人工智能在中国内地企业的贸易部署中已广泛普及",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962228926.html",
+      "time": "2026-12-23 13:56:38",
+      "ai_summary": "DRAM均价预测大幅上调",
+      "impact_analysis": "Omdia大幅上调2027年DRAM均价预测，叠加HBM售罄信号，半导体设备材料板块获资金关注，科创半导体设备ETF成交放量，利好存储芯片及设备板块。",
+      "affected_sectors": [
+        "存储芯片",
+        "半导体设备"
+      ],
+      "affected_stocks": [
+        "603986.SS",
+        "688012.SS"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "澳大利亚反垄断监管机构出台网络攻击集体豁免 免除企业联合应对合规顾虑",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612233962205720.html",
+      "time": "2026-12-23 13:16:33",
+      "ai_summary": "金融大模型应用风险治理标准发布",
+      "impact_analysis": "互金协会发布金融大模型应用风险治理指南，规范金融机构AI应用，短期利好金融科技合规服务商，长期推动金融AI健康有序发展，对A股金融科技板块影响偏多。",
+      "affected_sectors": [
+        "金融科技",
+        "人工智能"
+      ],
+      "affected_stocks": [
+        "300033.SZ",
+        "002410.SZ"
+      ],
+      "importance": 6
+    }
+  ]
+}

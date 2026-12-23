@@ -4663,5 +4663,105 @@
       "missed_signal": null,
       "lesson": null
     }
+  ],
+  "603186.SS": [
+    {
+      "date": "20261223",
+      "signal_date": "20261221",
+      "mode": "bear",
+      "entry_price": 123.34,
+      "pullback_pct": 9.4,
+      "limit_days": 3,
+      "analysis": "- 量：量比0.57x，缩量但近3日均量/涨停日量=110%，未真正缩量，OBV下降，资金持续流出。\n- 价：现价123.34跌破MA5/10/20全部均线，仅靠布林下轨118.30支撑，距20日高166.06已回撤25.7%。\n- 形：3连板后无有效企稳形态，MACD死叉向下、RSI 36.6弱势，属下跌中继而非回调末端。\n- 时：距涨停日56天，远超连板回调有效窗口（通常3-8天），时间维度已失效。\n- 反弹概率：低（≤30%）\n- 仓位建议：0成仓（冰点期1档，坚决不参与）\n- 最终结论：【放弃】",
+      "sentiment": "冰点期1档，坚决不参与",
+      "position": "0成仓",
+      "opinion": "【放弃】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
+    }
+  ],
+  "000716.SZ": [
+    {
+      "date": "20261223",
+      "signal_date": "20261221",
+      "mode": "bear",
+      "entry_price": 5.93,
+      "pullback_pct": 10.2,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量/涨停日量=100%，无缩量，量比0.87x，OBV上升但量能未有效萎缩，资金承接一般。\n- 价：股价5.93贴近MA5/MA10（5.94/5.92），MA20=5.98构成压力，布林中轨5.98压制，回调10.2%未破下轨5.34。\n- 形：3连板后回调13天，形态偏弱，MACD死叉向下，柱值-0.057，无企稳信号。\n- 时：回调13天已超短线窗口（通常5-8天），时间窗口过期，反弹动能衰减。\n- 反弹概率：低（≤30%）\n- 仓位建议：0成仓（冰点期1档）\n- 最终结论：【放弃】",
+      "sentiment": "冰点期1档",
+      "position": "0成仓",
+      "opinion": "【放弃】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
+    }
+  ],
+  "002565.SZ": [
+    {
+      "date": "20261223",
+      "signal_date": "20261218",
+      "mode": "bear",
+      "entry_price": 9.41,
+      "pullback_pct": 8.7,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量/涨停日量=85%，缩量不足，回调未充分洗盘；OBV上升显示资金仍在流入，但量比0.70x偏弱。\n- 价：股价9.41站上MA10（9.17）和MA20（9.27），MA5（9.48）构成短期压力；回调8.7%幅度偏浅，关键支撑9.17。\n- 形：3连板后高位震荡，MACD金叉向上、RSI 62.9，形态偏强但未形成有效回调企稳信号。\n- 时：距涨停6天，回调窗口尚可，但大盘冰点期+创业板跌超2%，系统性风险压制反弹节奏。\n- 反弹概率：低（≤30%）\n- 仓位建议：0成仓（冰点期1档，坚决不参与）\n- 最终结论：【放弃】",
+      "sentiment": "冰点期1档，坚决不参与",
+      "position": "0成仓",
+      "opinion": "【放弃】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
+    }
+  ],
+  "603360.SS": [
+    {
+      "date": "20261223",
+      "signal_date": "20261223",
+      "mode": "bear",
+      "entry_price": 11.82,
+      "pullback_pct": 5.4,
+      "limit_days": 3,
+      "analysis": "- 量：今日量比仅0.15x，近3日均量为涨停日34%，缩量明显但属跌停式缩量，OBV上升与价格背离，资金流向存疑。\n- 价：跌破MA5/MA10，仅靠MA20（11.31）支撑，距20日高13.13已回撤10%，关键位11.31一旦失守将打开下行空间。\n- 形：3连板后回调41天，形态已非\"连板回调\"而是高位派发后的阴跌，今日-9.98%跌停破坏形态。\n- 时：回调41天远超有效窗口（通常5-15天），时间窗口已失效，不构成短线回调买点。\n- 仓位建议：0成仓（冰点期1档，坚决不参与）\n- 反弹概率：低（≤30%）\n- 最终结论：【放弃】",
+      "sentiment": "冰点期1档，坚决不参与",
+      "position": "0成仓",
+      "opinion": "【放弃】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
+    }
   ]
 }
