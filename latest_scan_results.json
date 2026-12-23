@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-23 13:50",
+  "scan_time": "2026-12-23 14:45",
   "scan_date": "20261223",
   "data_date": "2026-12-22",
   "market": {
@@ -18,17 +18,17 @@
   },
   "regime": {
     "status": "bear",
-    "label": "2档: 低迷期 — 建议观望",
-    "avg_trend": -1.87,
+    "label": "1档: 冰点期 — 坚决不参与",
+    "avg_trend": -2.31,
     "recommended_mode": "bear"
   },
   "modes": {
     "bear": {
-      "count": 4,
+      "count": 5,
       "candidates": [
         {
           "code": "603186.SS",
-          "price": 123.34,
+          "price": 117.82,
           "signal_date": "20261221",
           "pullback_pct": 9.4,
           "limit_days": 3,
@@ -36,15 +36,23 @@
         },
         {
           "code": "000716.SZ",
-          "price": 5.93,
+          "price": 5.79,
           "signal_date": "20261221",
           "pullback_pct": 10.2,
           "limit_days": 3,
           "entity_ratio": 100.0
         },
         {
+          "code": "003007.SZ",
+          "price": 33.35,
+          "signal_date": "20261204",
+          "pullback_pct": 5.0,
+          "limit_days": 3,
+          "entity_ratio": 100.0
+        },
+        {
           "code": "002565.SZ",
-          "price": 9.41,
+          "price": 9.39,
           "signal_date": "20261218",
           "pullback_pct": 8.7,
           "limit_days": 3,
