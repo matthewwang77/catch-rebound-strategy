@@ -1,0 +1,43 @@
+{
+  "scan_time": "2026-12-24 15:27",
+  "scan_date": "20261224",
+  "data_date": "2026-12-24",
+  "market": {},
+  "regime": {
+    "status": "neutral",
+    "label": "数据不足，默认非熊市",
+    "avg_trend": 0,
+    "recommended_mode": "strict"
+  },
+  "modes": {
+    "bear": {
+      "count": 3,
+      "candidates": [
+        {
+          "code": "000716.SZ",
+          "price": 5.63,
+          "signal_date": "20261222",
+          "pullback_pct": 9.6,
+          "limit_days": 3,
+          "entity_ratio": 100.0
+        },
+        {
+          "code": "002565.SZ",
+          "price": 9.09,
+          "signal_date": "20261218",
+          "pullback_pct": 8.7,
+          "limit_days": 3,
+          "entity_ratio": 67.0
+        },
+        {
+          "code": "603360.SS",
+          "price": 11.82,
+          "signal_date": "20261223",
+          "pullback_pct": 5.4,
+          "limit_days": 3,
+          "entity_ratio": 100.0
+        }
+      ]
+    }
+  }
+}

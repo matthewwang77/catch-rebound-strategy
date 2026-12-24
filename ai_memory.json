@@ -4712,6 +4712,29 @@
       "why_wrong": null,
       "missed_signal": null,
       "lesson": null
+    },
+    {
+      "date": "20261224",
+      "signal_date": "20261222",
+      "mode": "bear",
+      "entry_price": 5.63,
+      "pullback_pct": 9.6,
+      "limit_days": 3,
+      "analysis": "- 量：量比0.60x，缩量不足（近3日均量/涨停日量=106%），OBV上升显示资金仍流入，但缩量未到位。\n- 价：现价5.63跌破MA5/10/20，均线空头压制，布林中轨5.86为关键压力，下方支撑4.90。\n- 形：3连板后回调，MACD死叉向下、RSI 35.2偏弱，未见止跌形态。\n- 时：回调11天，超出连板回调常规窗口（3-8天），时间窗口已过。\n- 仓位建议：0成仓（情绪冰点期1档）\n- 最终结论：【放弃】\n\n反弹概率：低（≤30%）",
+      "sentiment": "情绪冰点期1档",
+      "position": "0成仓",
+      "opinion": "【放弃】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
     }
   ],
   "002565.SZ": [
