@@ -1,0 +1,178 @@
+{
+  "date": "20261225",
+  "market_summary": "今日A股震荡调整，四大指数集体收跌，创业板指跌超2%，市场情绪偏弱。但大资金借道ETF逆势大额买入，科创50ETF成交创天量，显示机构对后市并不悲观。消息面缺乏重磅政策，以产业动态和公司公告为主，AI算力、机器人等题材仍受关注。",
+  "sentiment_impact": "中性",
+  "news": [
+    {
+      "title": "杰富瑞：看好SpaceX达成2027新增10GW算力的目标",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964327870.html",
+      "time": "2026-12-25 15:41:12",
+      "ai_summary": "大资金逆势爆买宽基ETF，科创50ETF成交创天量",
+      "impact_analysis": "市场下跌中机构大额申购ETF，传递底部承接信号，有助于稳定市场情绪，短期或缓解指数下行压力，关注后续资金持续性。",
+      "affected_sectors": [
+        "券商",
+        "科技成长"
+      ],
+      "affected_stocks": [
+        "510050.SS",
+        "588000.SS"
+      ],
+      "importance": 9
+    },
+    {
+      "title": "深圳续期个人申请深圳市新能源小汽车增量指标申领指引",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964341059.html",
+      "time": "2026-12-25 16:05:31",
+      "ai_summary": "杰富瑞看好SpaceX 2027年新增10GW算力目标",
+      "impact_analysis": "SpaceX大规模AI算力建设计划强化全球AI基建高景气预期，利好A股算力硬件产业链，光模块、服务器、电力设备等环节受益。",
+      "affected_sectors": [
+        "光模块",
+        "AI算力",
+        "电力设备"
+      ],
+      "affected_stocks": [
+        "300308.SZ",
+        "000988.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "协创数据：控股股东获4.5亿元增持专项贷款承诺函",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964366169.html",
+      "time": "2026-12-25 16:45:33",
+      "ai_summary": "特斯拉获批收购德国机床厂商，布局机器人上游",
+      "impact_analysis": "特斯拉收购精密机床资产用于人形机器人制造，强化机器人产业化预期，利好A股机器人执行器、机床及零部件板块。",
+      "affected_sectors": [
+        "机器人",
+        "机床设备"
+      ],
+      "affected_stocks": [
+        "300124.SZ",
+        "002527.SZ"
+      ],
+      "importance": 8
+    },
+    {
+      "title": "马斯克称明年AI将全方面超越人类",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964332779.html",
+      "time": "2026-12-25 15:49:02",
+      "ai_summary": "马斯克称2027年AI将全面超越人类",
+      "impact_analysis": "马斯克乐观预测AI奇点临近，提振市场对人工智能长期产业趋势的信心，短期催化AI应用、机器人等题材情绪。",
+      "affected_sectors": [
+        "人工智能",
+        "机器人"
+      ],
+      "affected_stocks": [
+        "002230.SZ",
+        "300124.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "中证协发布两项团体标准",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964355749.html",
+      "time": "2026-12-25 16:29:48",
+      "ai_summary": "高盛预计AI建设推高电子产品价格",
+      "impact_analysis": "AI数据中心需求推升内存芯片价格，电子终端涨价预期升温，利好存储芯片及消费电子上游，但可能压制下游需求。",
+      "affected_sectors": [
+        "存储芯片",
+        "消费电子"
+      ],
+      "affected_stocks": [
+        "603986.SS",
+        "002049.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "龙江交通：控股股东拟增持7400万元至8100万元股份",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964372586.html",
+      "time": "2026-12-25 16:53:24",
+      "ai_summary": "花旗预测美联储2027年底前转向降息",
+      "impact_analysis": "美联储降息预期强化全球流动性宽松前景，利好外资流入A股及成长股估值，但短期影响有限，需关注后续数据验证。",
+      "affected_sectors": [
+        "券商",
+        "成长股"
+      ],
+      "affected_stocks": [
+        "600030.SS",
+        "300059.SZ"
+      ],
+      "importance": 7
+    },
+    {
+      "title": "SpaceX遭已故员工母亲起诉 起诉书称其曾被要求每周工作约80小时",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964364069.html",
+      "time": "2026-12-25 16:39:45",
+      "ai_summary": "深圳续期新能源小汽车增量指标申领指引",
+      "impact_analysis": "深圳延续新能源车指标直接申领政策，稳定新能源汽车消费预期，利好比亚迪等本地新能源车企及产业链。",
+      "affected_sectors": [
+        "新能源汽车",
+        "锂电池"
+      ],
+      "affected_stocks": [
+        "002594.SZ",
+        "300750.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "长飞光纤、国泰海通等成立智能并购产业基金",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964364562.html",
+      "time": "2026-12-25 16:39:35",
+      "ai_summary": "华工科技800G和1.6T光模块已批量交付",
+      "impact_analysis": "光模块龙头批量交付高速产品，验证AI算力需求高景气，提振光模块板块情绪，但个股公告影响范围有限。",
+      "affected_sectors": [
+        "光模块",
+        "AI算力"
+      ],
+      "affected_stocks": [
+        "000988.SZ",
+        "300308.SZ"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "中国远洋运输公司增资至380.7亿",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964353847.html",
+      "time": "2026-12-25 16:25:20",
+      "ai_summary": "中国远洋运输公司增资至380.7亿，增幅372%",
+      "impact_analysis": "中远海运集团大幅增资，或预示航运资产整合与资本运作加速，利好航运板块估值重塑，关注后续整合动作。",
+      "affected_sectors": [
+        "航运",
+        "国企改革"
+      ],
+      "affected_stocks": [
+        "601919.SS",
+        "600018.SS"
+      ],
+      "importance": 6
+    },
+    {
+      "title": "韩国拟扩展数字“橡皮擦” 助删父母“晒娃”痕迹",
+      "source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612253964363549.html",
+      "time": "2026-12-25 16:39:05",
+      "ai_summary": "在岸人民币兑美元收跌26点",
+      "impact_analysis": "人民币小幅贬值，对A股整体影响中性，但可能加剧外资流出压力，关注北向资金动向及出口链企业汇率受益。",
+      "affected_sectors": [
+        "出口",
+        "纺织服装"
+      ],
+      "affected_stocks": [
+        "002832.SZ",
+        "600398.SS"
+      ],
+      "importance": 5
+    }
+  ]
+}

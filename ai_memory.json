@@ -4662,6 +4662,29 @@
       "why_wrong": null,
       "missed_signal": null,
       "lesson": null
+    },
+    {
+      "date": "20261225",
+      "signal_date": "20261214",
+      "mode": "strict",
+      "entry_price": 15.09,
+      "pullback_pct": 14.8,
+      "limit_days": 3,
+      "analysis": "- 量：近3日均量仅为涨停日25%，缩量充分但OBV持续下降，资金流出未止，量比0.40x显示交投清淡。\n- 价：股价15.09跌破MA5/10/20三线，均线空头压制；布林中轨15.66为反压，下方支撑看13.29下轨。\n- 形：3连板后回调14.8%，形态上属高位回落后的弱势整理，未出现止跌企稳信号。\n- 时：距涨停日已13天，回调窗口偏长，超短线反弹时效性减弱，需等放量确认。\n- 仓位建议：1成仓（低迷期2档）\n- 反弹概率：低（≤30%）\n- 最终结论：【观望】",
+      "sentiment": "低迷期2档",
+      "position": "1成仓",
+      "opinion": "【观望】",
+      "verified": false,
+      "return_7d": null,
+      "exit_reason": null,
+      "exit_day": null,
+      "verdict": null,
+      "review_analysis": null,
+      "review_quality": null,
+      "what_happened": null,
+      "why_wrong": null,
+      "missed_signal": null,
+      "lesson": null
     }
   ],
   "603186.SS": [
